@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zhanjiang Peninsula Intelligent Manufacturing Machinery Co., Ltd. · Food Processing Equipment</title>
+<meta name="description" content="Turnkey food processing lines and machines for seafood, meat &amp; poultry, fruit &amp; vegetable and ready-meal plants. Based in Zhanjiang, China.">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Barlow+Condensed:wght@500;600;700&display=swap">
+<style>
+:root{
+  --navy:#0d2137; --navy2:#14324f; --teal:#0e7c8c; --teal-l:#19a6b8;
+  --ink:#16202b; --muted:#6b7a8a; --line:#e2e8ee; --bg:#f6f8fa; --white:#fff;
+  --shadow:0 10px 30px rgba(13,33,55,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Noto Sans SC","Microsoft YaHei",-apple-system,"Segoe UI",Arial,sans-serif;
+  color:var(--ink);background:var(--white);line-height:1.65;-webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+
+/* ---------- nav ---------- */
+.nav{position:sticky;top:0;z-index:50;background:rgba(13,33,55,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav-in{display:flex;align-items:center;gap:28px;height:66px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;letter-spacing:.3px}
+.brand .mark{width:30px;height:30px;border:2px solid var(--teal-l);border-radius:6px;display:flex;align-items:center;justify-content:center;font-family:"Barlow Condensed",sans-serif;font-size:15px;color:var(--teal-l)}
+.brand span.t{display:block;font-size:14px;line-height:1.2}
+.brand span.s{display:block;font-size:10px;font-weight:400;color:#9db0c2;letter-spacing:1.4px;text-transform:uppercase}
+.nav ul{display:flex;gap:24px;margin-left:auto;list-style:none}
+.nav ul a{color:#c9d6e2;font-size:13.5px;letter-spacing:.2px;transition:color .2s}
+.nav ul a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:4px;font-size:13.5px;font-weight:500;background:var(--teal);color:#fff;transition:background .2s,transform .2s}
+.btn:hover{background:var(--teal-l)}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.1)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:linear-gradient(115deg,#0a1b2e 0%,#123753 55%,#0e4a5c 100%);color:#fff;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-140px;top:-120px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(25,166,184,.28),transparent 65%)}
+.hero-in{position:relative;z-index:2;padding:78px 0 66px;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:11.5px;letter-spacing:2.4px;text-transform:uppercase;color:#7fd3de;margin-bottom:18px}
+.eyebrow:before{content:"";width:26px;height:1px;background:#7fd3de}
+h1{font-size:40px;line-height:1.22;font-weight:700;letter-spacing:-.3px}
+h1 em{font-style:normal;color:#7fd3de}
+.hero p.lead{margin-top:16px;color:#b9cad9;font-size:15px;max-width:540px}
+.hero p.cn{margin-top:8px;color:#8ea3b6;font-size:13.5px}
+.hero-cta{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.14)}
+.stat{background:rgba(8,24,38,.55);padding:20px 18px}
+.stat b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:30px;font-weight:600;color:#fff;letter-spacing:.5px}
+.stat span{display:block;font-size:11.5px;color:#8ea3b6;letter-spacing:.4px;margin-top:2px}
+
+/* ---------- strip ---------- */
+.strip{background:var(--bg);border-bottom:1px solid var(--line)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.strip .cell{padding:26px 22px;border-left:1px solid var(--line)}
+.strip .cell:first-child{border-left:0;padding-left:0}
+.strip h4{font-size:13.5px;font-weight:700;letter-spacing:.2px}
+.strip h4 small{display:block;font-size:11px;color:var(--muted);font-weight:400;letter-spacing:.6px;margin-top:2px;text-transform:uppercase}
+.strip p{font-size:12.5px;color:var(--muted);margin-top:8px;line-height:1.6}
+
+/* ---------- section ---------- */
+section.block{padding:72px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:34px;flex-wrap:wrap}
+.sec-head h2{font-size:27px;letter-spacing:-.2px}
+.sec-head h2 small{display:block;font-size:13px;color:var(--muted);font-weight:400;margin-top:6px;letter-spacing:.6px}
+.sec-head .note{font-size:12.5px;color:var(--muted);max-width:420px}
+
+/* filters */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink);padding:8px 16px;border-radius:999px;font-size:13px;cursor:pointer;transition:all .18s}
+.chip small{color:var(--muted);font-size:11px;margin-left:6px}
+.chip:hover{border-color:#b9c6d3}
+.chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.chip.on small{color:#9db0c2}
+
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{border:1px solid var(--line);background:#fff;border-radius:6px;overflow:hidden;transition:box-shadow .22s,transform .22s,border-color .22s;cursor:zoom-in}
+.card:hover{box-shadow:var(--shadow);transform:translateY(-3px);border-color:#cfdae4}
+.thumb{aspect-ratio:4/3;background:#fff;display:flex;align-items:center;justify-content:center;padding:14px;border-bottom:1px solid #f0f3f6}
+.thumb img{max-height:100%;max-width:100%;object-fit:contain}
+.card .meta{padding:15px 16px 17px}
+.card .meta h3{font-size:14px;font-weight:700;line-height:1.35}
+.card .meta h3 em{display:block;font-style:normal;font-family:"Barlow Condensed",sans-serif;font-size:15px;letter-spacing:.3px;color:var(--navy2);font-weight:600}
+.card .meta p{font-size:12px;color:var(--muted);margin-top:7px;line-height:1.55}
+.card .meta .tagline{display:inline-block;margin-top:10px;font-size:10.5px;letter-spacing:1.2px;text-transform:uppercase;color:var(--teal);border-top:2px solid var(--teal);padding-top:5px}
+
+/* category overview */
+.cat-list{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.cat{display:flex;align-items:baseline;gap:10px;padding:16px 18px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
+.cat i{font-family:"Barlow Condensed",sans-serif;font-style:normal;color:#b7c4d1;font-size:13px;min-width:22px}
+.cat b{font-size:13.5px;font-weight:500}
+.cat span{font-size:11.5px;color:var(--muted);margin-left:auto;text-align:right;line-height:1.4}
+
+/* process */
+.dark{background:var(--navy);color:#fff}
+.dark .sec-head h2{color:#fff}
+.dark .sec-head h2 small{color:#8ea3b6}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.step{border-top:2px solid rgba(127,211,222,.5);padding-top:16px}
+.step b{font-family:"Barlow Condensed",sans-serif;font-size:13px;letter-spacing:1.6px;color:#7fd3de}
+.step h4{font-size:15px;margin:8px 0 6px}
+.step p{font-size:12.5px;color:#a8bccd;line-height:1.65}
+
+/* contact */
+.contact{background:var(--bg)}
+.contact-in{display:grid;grid-template-columns:1fr .9fr;gap:48px;align-items:start}
+.contact h2{font-size:27px;margin-bottom:12px}
+.contact p.intro{color:var(--muted);font-size:14px;max-width:520px}
+.rows{margin-top:26px;border-top:1px solid var(--line)}
+.row{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+.row b{min-width:92px;color:var(--muted);font-weight:400;font-size:12px;letter-spacing:.6px;text-transform:uppercase;padding-top:2px}
+.card-contact{background:var(--navy);color:#fff;padding:32px;border-radius:6px}
+.card-contact h3{font-size:16px;letter-spacing:.2px}
+.card-contact p{font-size:12.5px;color:#a8bccd;margin-top:8px}
+.card-contact .btn{margin-top:22px;width:100%;justify-content:center}
+.card-contact dl{margin-top:24px;border-top:1px solid rgba(255,255,255,.14);padding-top:18px}
+.card-contact dt{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:#8ea3b6}
+.card-contact dd{font-size:14px;margin:3px 0 14px}
+
+footer{background:#081727;color:#7d90a3;font-size:12px}
+.foot{display:flex;justify-content:space-between;gap:20px;padding:26px 0;flex-wrap:wrap;align-items:center}
+footer b{color:#c9d6e2;font-weight:500}
+
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(6,16,26,.94);display:none;align-items:center;justify-content:center;z-index:99;padding:40px}
+.lb.on{display:flex}
+.lb img{max-width:min(1100px,92vw);max-height:84vh;object-fit:contain;background:#fff}
+.lb .cap{position:absolute;bottom:26px;left:0;right:0;text-align:center;color:#dbe6ef;font-size:13px}
+.lb .x{position:absolute;top:20px;right:26px;color:#fff;font-size:26px;cursor:pointer;line-height:1}
+
+@media(max-width:1000px){
+  .hero-in{grid-template-columns:1fr;gap:34px}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .strip .wrap{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .cat-list{grid-template-columns:repeat(2,1fr)}
+  .contact-in{grid-template-columns:1fr}
+  .nav ul{display:none}
+}
+@media(max-width:680px){
+  h1{font-size:29px}
+  .grid{grid-template-columns:repeat(2,1fr);gap:14px}
+  .cat-list{grid-template-columns:1fr}
+  section.block{padding:52px 0}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .hero-in{padding:56px 0 44px}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== 导航 ===== -->
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top">
+      <span class="mark">BP</span>
+      <span>
+        <span class="t">半岛智造机械</span>
+        <span class="s">Peninsula Machinery</span>
+      </span>
+    </a>
+    <ul>
+      <li><a href="#products">Equipment / 设备</a></li>
+      <li><a href="#catalog">Catalog / 全品类</a></li>
+      <li><a href="#service">Service / 服务</a></li>
+      <li><a href="#contact">Contact / 联系</a></li>
+    </ul>
+    <a class="btn ghost" href="#contact">Get a Quote / 获取报价</a>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="hero" id="top">
+  <div class="wrap hero-in">
+    <div>
+      <span class="eyebrow">Zhanjiang · Guangdong · China</span>
+      <h1>Food processing machines and <em>turnkey lines</em> — built for seafood plants.</h1>
+      <p class="lead">From a single grader to a complete shrimp or fish processing line: we design the layout, build the equipment and support the start-up. 304 / 316L stainless steel, customised to your capacity.</p>
+      <p class="cn">从单机到整线：虾类、鱼类、肉禽、果蔬、预制菜加工设备，含整厂布局规划与调试服务。</p>
+      <div class="hero-cta">
+        <a class="btn" href="#products">Browse equipment / 浏览设备</a>
+        <a class="btn ghost" href="https://wa.me/8613927272545">WhatsApp us</a>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>23</b><span>Equipment categories / 设备门类</span></div>
+      <div class="stat"><b>4</b><span>Industry sectors / 应用行业</span></div>
+      <div class="stat"><b>1 : 1</b><span>Custom-built to capacity / 按产能定制</span></div>
+      <div class="stat"><b>Zhanjiang</b><span>Seafood equipment base / 水产设备产业带</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 能力条 ===== -->
+<section class="strip">
+  <div class="wrap">
+    <div class="cell">
+      <h4>Turnkey Planning<small>整厂规划</small></h4>
+      <p>Process flow, line layout and capacity matching before a single machine is built.</p>
+    </div>
+    <div class="cell">
+      <h4>Standard &amp; Custom<small>标准与非标</small></h4>
+      <p>Standard models for fast delivery; non-standard units built to your product.</p>
+    </div>
+    <div class="cell">
+      <h4>Hygiene First<small>食品级设计</small></h4>
+      <p>Food-grade stainless steel, open frames, easy cleaning and drainage.</p>
+    </div>
+    <div class="cell">
+      <h4>After-sales<small>售后与调试</small></h4>
+      <p>Installation guidance, commissioning support and spare parts supply.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 设备 ===== -->
+<section class="block" id="products">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Featured equipment<small>主推设备 · 首批 16 款，其余门类持续上线</small></h2>
+      <p class="note">Click any photo to enlarge. Specifications are tailored to your raw material and required output — send us your capacity and we will size the machine.</p>
+    </div>
+
+    <div class="filters">
+      <button class="chip on" data-f="all">All<small>全部</small></button>
+      <button class="chip" data-f="grading">Grading<small>分选</small></button>
+      <button class="chip" data-f="shrimp">Shrimp<small>虾类</small></button>
+      <button class="chip" data-f="fish">Fish<small>鱼类</small></button>
+      <button class="chip" data-f="freeze">Freezing<small>速冻</small></button>
+    </div>
+
+    <div class="grid">
+      <article class="card" data-cat="grading">
+        <div class="thumb"><img src="assets/img/grade-roller.jpg" alt="Shrimp roller grader"></div>
+        <div class="meta">
+          <h3><em>Shrimp Roller Grader</em>虾滚筒分选机</h3>
+          <p>8-roller and 12-roller drums, adjustable gaps, gentle rotation for head-on shrimp.</p>
+          <span class="tagline">8 / 12 Roller</span>
+        </div>
+      </article>
+
+      <article class="card" data-cat="grading">
+        <div class="thumb"><img src="assets/img/grade-poke.jpg" alt="Poke type weighing grader"></div>
+        <div class="meta">
+          <h3><em>Poke-Type Weighing Grader</em>拨杆式称重分选机</h3>
+          <p>Weighs each piece and pushes it into the right grade outlet — weight-based, not size-based.</p>
+          <span class="tagline">Weight Sorting</span>
+        </div>
+      </article>
+
+      <article class="card" data-cat="grading">
+        <div class="thumb"><img src="assets/img/grade-spiral.jpg" alt="Spiral hopper weighing grader"></div>
+        <div class="meta">
+          <h3><em>Spiral Hopper Weighing Grader</em>螺旋料盒式称重分选机</h3>
+          <p>Hopper-fed spiral distribution, high throughput for shrimp and small fish.</p>
+          <span class="tagline">High Capacity</span>
+        </div>
+      </article>
+
+      <article class="card" data-cat="grading">
+        <div class="thumb"><img src="assets/img/grade-xray.jpg" alt="X-ray foreign material inspector"></div>
+        <div class="meta">
+          <h3><em>X-Ray Foreign Body Inspector</em>X光异物检测机</h3>
+          <p>Inline inspection with automatic reject for bone, shell and metal contamination.</p>
+          <span class="tagline">Quality Control</span>
+        </div>
+      </article>
+
+      <article class="card" data-cat="shrimp">
+        <div class="thumb"><img src="assets/img/sh-peel.jpg" alt="Shrimp deheading and shelling machine"></div>
+        <div class="meta">
+          <h3><em>Shrimp Deheading &amp; Shelling Machine</em>虾去头剥壳机</h3>
+          <p>Deheads and shells in one pass, with shell / meat / water separation.</p>
+          <span class="tagline">Peeled Shrimp</span>
+        </div>
+      </article>
+
+      <article class="card" data-cat="shrimp">
+        <div class="thumb"><img src="assets/img/sh-backshell.jpg" alt="Shrimp back opening gutting and shelling machine"></div>
+        <div class="meta">
+          <h3><em>Back-Opening, Gutting &amp; Shelling</em>虾开背去肠剥壳机</h3>
+          <p>Opens the back, removes the vein and shells the body for butterfly / nobashi products.</p>
+          <span class="tagline">Nobashi / Butterfly</span>
+        </div>
+      </article>
+
+      <article class="card" data-cat="shrimp">
+        <div class="thumb"><img src="assets/img/sh-back.jpg" alt="Shrimp back opening machine"></div>
+        <div class="meta">
+          <h3><em>Shrimp Back-Opening Machine</em>虾开背机</h3>
+          <p>Single-function back cutting with adjustable blade depth, for cooked and raw shrimp.</p>
+          <span class="tagline">Adjustable Depth</span>
+        </div>
+      </article>
+
+      <article class="card" data-cat="shrimp">
+        <div class="thumb"><img src="assets/img/sh-belly.jpg" alt="Shrimp belly opening machine for sushi ebi"></div>
+        <div class="meta">
+          <h3><em>Belly-Opening Machine</em>虾开肚机（寿司虾）</h3>
+          <p>Belly cut and flattening for sushi ebi, keeping the tail intact and the shape even.</p>
+          <span class="tagline">Sushi Ebi</span>
+        </div>
+      </article>
+
+      <article class="card" data-cat="shrimp">
+        <div class="thumb"><img src="assets/img/sh-dry.jpg" alt="Continuous dewatering machine"></div>
+        <div class="meta">
+          <h3><em>Continuous Dewatering Machine</em>智能连续甩干沥水机</h3>
+          <p>Centrifugal dewatering before weighing or freezing, continuous in-line operation.</p>
+          <span class="tagline">Dewatering</span>
+        </div>
+      </article>
+
+      <article class="card" data-cat="fish">
+        <div class="thumb"><img src="assets/img/fish-back.jpg" alt="Fish back opening machine"></div>
+        <div class="meta">
+          <h3><em>Fish Back-Opening Machine</em>鱼开背机</h3>
+          <p>Back cut for whole fish and fillet lines; guides adjustable to fish size.</p>
+          <span class="tagline">Whole Fish</span>
+        </div>
+      </article>
+
+      <article class="card" data-cat="fish">
+        <div class="thumb"><img src="assets/img/fish-skin.jpg" alt="Fish fillet skinning machine"></div>
+        <div class="meta">
+          <h3><em>Fish Fillet Skinning Machine</em>鱼柳去皮机</h3>
+          <p>Removes skin from fillets with minimal meat loss; refrigerated version available.</p>
+          <span class="tagline">Minimal Loss</span>
+        </div>
+      </article>
+
+      <article class="card" data-cat="fish">
+        <div class="thumb"><img src="assets/img/fish-scale.jpg" alt="Drum tunnel fish scaling machine"></div>
+        <div class="meta">
+          <h3><em>Drum Scaling Machine</em>滚筒隧道式打鳞机</h3>
+          <p>Continuous drum scaling with water spray, scaled fish come out clean.</p>
+          <span class="tagline">Continuous</span>
+        </div>
+      </article>
+
+      <article class="card" data-cat="fish">
+        <div class="thumb"><img src="assets/img/fish-grade.jpg" alt="Long fish drum grader"></div>
+        <div class="meta">
+          <h3><em>Long-Fish Drum Grader</em>长条鱼滚筒分选机</h3>
+          <p>Multi-deck drum grading for long fish such as hake, tilapia and mackerel.</p>
+          <span class="tagline">Multi-Deck</span>
+        </div>
+      </article>
+
+      <article class="card" data-cat="freeze">
+        <div class="thumb"><img src="assets/img/fz-spiral1.jpg" alt="Single spiral quick freezer"></div>
+        <div class="meta">
+          <h3><em>Single Spiral Quick Freezer</em>单螺旋速冻机</h3>
+          <p>Compact spiral freezer for shrimp and fillet blocks, small footprint.</p>
+          <span class="tagline">Quick Freezing</span>
+        </div>
+      </article>
+
+      <article class="card" data-cat="freeze">
+        <div class="thumb"><img src="assets/img/fz-spiral2.jpg" alt="Double spiral quick freezer"></div>
+        <div class="meta">
+          <h3><em>Double Spiral Quick Freezer</em>双螺旋速冻机</h3>
+          <p>Two-belt spiral for higher output per square metre of cold room.</p>
+          <span class="tagline">High Output</span>
+        </div>
+      </article>
+
+      <article class="card" data-cat="freeze">
+        <div class="thumb"><img src="assets/img/fz-tunnel.jpg" alt="Plate belt impact tunnel freezer"></div>
+        <div class="meta">
+          <h3><em>Plate-Belt Impact Tunnel Freezer</em>板带冲击式速冻隧道</h3>
+          <p>High-velocity air impingement for IQF shrimp and thin fish portions.</p>
+          <span class="tagline">IQF</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 全品类目录 ===== -->
+<section class="block" id="catalog" style="background:var(--bg);padding-top:64px">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Full equipment catalog<small>全品类目录 · 23 大门类，可单机采购也可整线配置</small></h2>
+      <p class="note">The categories below are all produced or supplied by our workshop. Photos for the remaining categories are being added batch by batch — tell us the category you need and we will send the detail sheet directly.</p>
+    </div>
+    <div class="cat-list">
+      <div class="cat"><i>01</i><b>分选类</b><span>Grading &amp; sorting</span></div>
+      <div class="cat"><i>02</i><b>开背挑肠去壳类</b><span>Back-opening, gutting, shelling</span></div>
+      <div class="cat"><i>03</i><b>速冻类</b><span>Quick freezing</span></div>
+      <div class="cat"><i>04</i><b>蒸煮水煮类</b><span>Steam &amp; water cooking</span></div>
+      <div class="cat"><i>05</i><b>过浆油炸类</b><span>Battering &amp; frying</span></div>
+      <div class="cat"><i>06</i><b>去皮类</b><span>Skinning</span></div>
+      <div class="cat"><i>07</i><b>去鳞类</b><span>Scaling</span></div>
+      <div class="cat"><i>08</i><b>二去三去类</b><span>Double / triple dressing</span></div>
+      <div class="cat"><i>09</i><b>鱼开片类</b><span>Fish slicing / filleting</span></div>
+      <div class="cat"><i>10</i><b>鱼化色类</b><span>Fish colouring tanks</span></div>
+      <div class="cat"><i>11</i><b>清洗类</b><span>Washing &amp; cleaning</span></div>
+      <div class="cat"><i>12</i><b>输送类</b><span>Conveying</span></div>
+      <div class="cat"><i>13</i><b>搅拌类</b><span>Mixing &amp; tumbling</span></div>
+      <div class="cat"><i>14</i><b>鱼丸鱼糜类</b><span>Fish balls &amp; surimi</span></div>
+      <div class="cat"><i>15</i><b>包装类</b><span>Packaging</span></div>
+      <div class="cat"><i>16</i><b>更衣室工器具</b><span>Changing room &amp; tools</span></div>
+      <div class="cat"><i>17</i><b>盘作业类</b><span>Tray handling</span></div>
+      <div class="cat"><i>18</i><b>解冻类</b><span>Thawing / defrosting</span></div>
+      <div class="cat"><i>19</i><b>振动筛类</b><span>Vibrating screens</span></div>
+      <div class="cat"><i>20</i><b>臭氧消毒类</b><span>Ozone sterilising</span></div>
+      <div class="cat"><i>21</i><b>鱿鱼机类</b><span>Squid processing</span></div>
+      <div class="cat"><i>22</i><b>综合设备</b><span>Comprehensive equipment</span></div>
+      <div class="cat"><i>23</i><b>储物罐类</b><span>Storage tanks</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 服务流程 ===== -->
+<section class="block dark" id="service">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>How a project runs<small>合作流程 · 从原料到出成率</small></h2>
+      <p class="note" style="color:#8ea3b6">Every proposal starts with your raw material and your target output, not with a catalogue number.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <b>STEP 01</b>
+        <h4>Material &amp; capacity</h4>
+        <p>Species, size range, fresh or frozen, required kg/h or tons/day.</p>
+      </div>
+      <div class="step">
+        <b>STEP 02</b>
+        <h4>Line layout</h4>
+        <p>Process flow drawing, machine list and workshop space plan.</p>
+      </div>
+      <div class="step">
+        <b>STEP 03</b>
+        <h4>Build &amp; test</h4>
+        <p>Fabrication in our workshop, trial run with your product samples.</p>
+      </div>
+      <div class="step">
+        <b>STEP 04</b>
+        <h4>Ship &amp; support</h4>
+        <p>Export packing, installation guidance, commissioning and spares.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 联系 ===== -->
+<section class="block contact" id="contact">
+  <div class="wrap contact-in">
+    <div>
+      <h2>Tell us what you process<small style="display:block;font-size:13px;color:var(--muted);font-weight:400;margin-top:6px">告诉我们您加工的原料和产能</small></h2>
+      <p class="intro">Send us the product, the size range and the output you need. We will come back with a machine selection, a line layout and a quotation — usually within one working day.</p>
+      <div class="rows">
+        <div class="row"><b>Company</b><span>Zhanjiang Peninsula Intelligent Manufacturing Machinery Co., Ltd.<br>湛江市半岛智造机械有限公司</span></div>
+        <div class="row"><b>Location</b><span>Zhanjiang, Guangdong, China<br>中国广东省湛江市</span></div>
+        <div class="row"><b>Contact</b><span>Zhou Jingpeng · General Manager · 周经澎 总经理</span></div>
+        <div class="row"><b>Tel / WhatsApp</b><span>+86-13927272545</span></div>
+        <div class="row"><b>Email</b><span>k13802348282@126.com</span></div>
+      </div>
+    </div>
+    <aside class="card-contact">
+      <h3>Request a quote<br>获取报价</h3>
+      <p>Fastest reply on WhatsApp. Send a photo or video of your raw material and we will tell you which machine fits.</p>
+      <a class="btn" href="https://wa.me/8613927272545">Chat on WhatsApp</a>
+      <dl>
+        <dt>Working hours</dt>
+        <dd>Mon – Sat · 08:30 – 18:00 (GMT+8)</dd>
+        <dt>Export</dt>
+        <dd>Wooden case packing, FOB / CIF terms</dd>
+        <dt>Lead time</dt>
+        <dd>Standard models 15–30 days</dd>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 <b>Zhanjiang Peninsula Intelligent Manufacturing Machinery Co., Ltd.</b> · 湛江市半岛智造机械有限公司</span>
+    <span>Seafood · Meat &amp; Poultry · Fruit &amp; Vegetable · Ready Meal</span>
+  </div>
+</footer>
+
+<!-- ===== 灯箱 ===== -->
+<div class="lb" id="lb">
+  <span class="x" id="lbx">&times;</span>
+  <img id="lbi" src="assets/img/grade-roller.jpg" alt="">
+  <div class="cap" id="lbc"></div>
+</div>
+
+<script>
+// 分类筛选
+var chips = document.querySelectorAll('.chip');
+var cards = document.querySelectorAll('.card');
+for (var i = 0; i < chips.length; i++) {
+  chips[i].addEventListener('click', function () {
+    for (var j = 0; j < chips.length; j++) chips[j].classList.remove('on');
+    this.classList.add('on');
+    var f = this.getAttribute('data-f');
+    for (var k = 0; k < cards.length; k++) {
+      cards[k].style.display = (f === 'all' || cards[k].getAttribute('data-cat') === f) ? '' : 'none';
+    }
+  });
+}
+
+// 灯箱
+var lb = document.getElementById('lb');
+var lbi = document.getElementById('lbi');
+var lbc = document.getElementById('lbc');
+for (var m = 0; m < cards.length; m++) {
+  cards[m].addEventListener('click', function () {
+    var img = this.querySelector('img');
+    lbi.src = img.src;
+    lbi.alt = img.alt;
+    lbc.textContent = this.querySelector('h3').textContent;
+    lb.classList.add('on');
+  });
+}
+function closeLb() { lb.classList.remove('on'); lbi.src = ''; }
+document.getElementById('lbx').addEventListener('click', closeLb);
+lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeLb(); });
+</script>
+</body>
+</html>
