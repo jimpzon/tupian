@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Equipment Catalog · Zhanjiang Peninsula Intelligent Manufacturing Machinery Co., Ltd.</title>
+<meta name="description" content="Full equipment catalog: shrimp and fish processing, quick freezing, cooking, glazing, conveying and packaging machines. 380+ machine types from Zhanjiang, China.">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Barlow+Condensed:wght@500;600;700&display=swap">
+<style>
+:root{--navy:#0d2137;--teal:#0e7c8c;--teal-l:#19a6b8;--ink:#16202b;--muted:#6b7a8a;--line:#e2e8ee;--bg:#f6f8fa}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Noto Sans SC","Microsoft YaHei",-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;background:#fff}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+.top{position:sticky;top:0;z-index:60;background:rgba(13,33,55,.97);backdrop-filter:blur(8px)}
+.top-in{max-width:1440px;margin:0 auto;padding:0 24px;height:62px;display:flex;align-items:center;gap:18px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff}
+.brand .mark{width:28px;height:28px;border:2px solid var(--teal-l);border-radius:5px;display:flex;align-items:center;justify-content:center;font-family:"Barlow Condensed",sans-serif;font-size:14px;color:var(--teal-l)}
+.brand span.t{display:block;font-size:13px;font-weight:700;line-height:1.2}
+.brand span.s{display:block;font-size:9.5px;color:#9db0c2;letter-spacing:1.3px;text-transform:uppercase}
+.navlink{color:#a9bccd;font-size:12.5px;line-height:1.2;padding-right:14px;border-right:1px solid rgba(255,255,255,.12)}
+.navlink:hover{color:#fff}
+.navlink small{display:block;font-size:9.5px;color:#7d93a8}
+.navlink:last-of-type{border-right:0}
+.search{margin-left:auto;position:relative;width:300px;max-width:38vw}
+.search input{width:100%;height:36px;border-radius:4px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.08);color:#fff;padding:0 12px 0 34px;font-size:13px;outline:none}
+.search input::placeholder{color:#8ea3b6}
+.search svg{position:absolute;left:10px;top:9px;width:14px;height:14px;fill:#8ea3b6}
+.wa{display:inline-flex;align-items:center;gap:6px;background:var(--teal);color:#fff;font-size:12.5px;padding:9px 14px;border-radius:4px;white-space:nowrap}
+.wa:hover{background:var(--teal-l)}
+.layout{max-width:1440px;margin:0 auto;display:grid;grid-template-columns:246px 1fr;gap:0;padding:0 24px}
+aside{border-right:1px solid var(--line);padding:22px 18px 40px 0}
+aside h2{font-size:10.5px;letter-spacing:1.8px;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.cat{display:flex;width:100%;align-items:flex-start;gap:8px;background:none;border:0;text-align:left;padding:7px 8px;border-radius:4px;cursor:pointer;color:var(--ink);font-size:12.5px;line-height:1.35}
+.cat:hover{background:var(--bg)}
+.cat.on{background:var(--navy);color:#fff}
+.cat span{flex:1}
+.cat small{display:block;font-size:10.5px;color:var(--muted);margin-top:1px}
+.cat.on small{color:#9db0c2}
+.cat b{font-weight:400;font-size:10.5px;color:var(--muted);padding-top:2px}
+.cat.on b{color:#9db0c2}
+main{padding:26px 0 60px 26px;min-width:0}
+.intro{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:22px;flex-wrap:wrap}
+.intro h1{font-size:24px;letter-spacing:-.2px}
+.intro h1 small{display:block;font-size:12.5px;color:var(--muted);font-weight:400;margin-top:5px}
+.count{font-size:12px;color:var(--muted)}
+.count b{color:var(--ink);font-size:15px;font-family:"Barlow Condensed",sans-serif}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{border:1px solid var(--line);border-radius:5px;overflow:hidden;background:#fff;cursor:zoom-in;transition:box-shadow .2s,transform .2s,border-color .2s}
+.card:hover{box-shadow:0 8px 22px rgba(13,33,55,.09);transform:translateY(-2px);border-color:#cfdae4}
+.thumb{aspect-ratio:4/3;position:relative;display:flex;align-items:center;justify-content:center;padding:8px;background:#fff;border-bottom:1px solid #f1f4f7}
+.thumb img{max-height:100%;max-width:100%;object-fit:contain}
+.thumb .play{position:absolute;bottom:8px;right:8px;width:26px;height:26px;border-radius:50%;background:rgba(13,33,55,.86);color:#fff;font-size:10px;font-style:normal;display:flex;align-items:center;justify-content:center;padding-left:2px}
+.card.hasvid .thumb{border-bottom-color:#dceaf0}
+.thumb.noimg{background:repeating-linear-gradient(45deg,#fafbfc,#fafbfc 8px,#f3f6f8 8px,#f3f6f8 16px)}
+.thumb.noimg span{font-size:10px;color:#a9b6c2;letter-spacing:1px;text-transform:uppercase}
+.meta{padding:10px 11px 12px}
+.meta h3{font-size:11.5px;font-weight:400;line-height:1.4;color:var(--muted)}
+.meta h3 em{display:block;font-style:normal;font-size:12.5px;font-weight:600;color:var(--ink);font-family:"Barlow Condensed","Noto Sans SC",sans-serif;letter-spacing:.2px;margin-bottom:2px}
+.hint{display:none;padding:30px 0;color:var(--muted);font-size:13px}
+.cta{margin-top:34px;border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:22px 24px;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.cta div{flex:1;min-width:240px}
+.cta h3{font-size:16px}
+.cta p{font-size:12.5px;color:var(--muted);margin-top:4px}
+footer{border-top:1px solid var(--line);background:#081727;color:#7d90a3;font-size:12px}
+.foot{max-width:1440px;margin:0 auto;padding:22px 24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer b{color:#c9d6e2;font-weight:500}
+.lb{position:fixed;inset:0;background:rgba(6,16,26,.94);display:none;align-items:center;justify-content:center;z-index:99;padding:40px}
+.lb.on{display:flex}
+.lb img{max-width:min(1100px,92vw);max-height:84vh;object-fit:contain;background:#fff}
+.lb video{max-width:min(880px,92vw);max-height:84vh;background:#000;border-radius:4px}
+.lb .cap{position:absolute;bottom:24px;left:0;right:0;text-align:center;color:#dbe6ef;font-size:13px}
+.lb .x{position:absolute;top:18px;right:24px;color:#fff;font-size:26px;cursor:pointer;line-height:1}
+@media(max-width:1200px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:900px){
+  .layout{grid-template-columns:1fr;padding:0 16px}
+  aside{border-right:0;border-bottom:1px solid var(--line);padding:14px 0;display:flex;gap:6px;overflow-x:auto}
+  aside h2{display:none}
+  .cat{width:auto;white-space:nowrap;background:var(--bg);border-radius:99px;padding:7px 12px}
+  .cat small{display:none}
+  .cat b{display:none}
+  main{padding:18px 0 44px}
+  .search{width:150px}
+  .wa{display:none}
+}
+@media(max-width:640px){.grid{grid-template-columns:repeat(2,1fr);gap:10px}.intro h1{font-size:20px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="/tupian/">
+      <span class="mark">BP</span>
+      <span><span class="t">半岛智造机械</span><span class="s">Peninsula Machinery</span></span>
+    </a>
+    <a class="navlink" href="/tupian/">Home<small>首页</small></a>
+    <a class="navlink" href="/tupian/catalog.html">Catalog<small>目录</small></a>
+    <div class="search">
+      <svg viewBox="0 0 24 24"><path d="M10 2a8 8 0 105.3 14l4.4 4.4 1.4-1.4-4.4-4.4A8 8 0 0010 2zm0 2a6 6 0 110 12 6 6 0 010-12z"/></svg>
+      <input id="q" type="search" placeholder="Search machine / 搜索设备" autocomplete="off">
+    </div>
+    <a class="wa" href="https://wa.me/8613927272545">WhatsApp</a>
+  </div>
+</header>
+
+<div class="layout">
+  <aside>
+    <h2>Categories / 设备门类</h2>
+    <button class="cat on" data-c="all"><span>All equipment</span><b>260</b></button>
+    <button class="cat" data-c="PL"><span>Production Lines<small>流水线类</small></span><b>49</b></button>
+    <button class="cat" data-c="SH"><span>Shrimp Processing<small>虾加工类</small></span><b>13</b></button>
+    <button class="cat" data-c="FISH"><span>Fish Processing<small>鱼加工类</small></span><b>41</b></button>
+    <button class="cat" data-c="SQ"><span>Squid &amp; Cuttlefish Processing<small>鱿鱼墨鱼加工类</small></span><b>6</b></button>
+    <button class="cat" data-c="GR"><span>Grading &amp; Sorting<small>分选挑选类</small></span><b>11</b></button>
+    <button class="cat" data-c="FZ"><span>Quick Freezing<small>制冷速冻类</small></span><b>9</b></button>
+    <button class="cat" data-c="COOK"><span>Cooking &amp; Frying<small>水煮蒸煮油炸类</small></span><b>11</b></button>
+    <button class="cat" data-c="ICE"><span>Glazing, Water &amp; Ice<small>包冰加水碎冰类</small></span><b>12</b></button>
+    <button class="cat" data-c="CUT"><span>Cutting, Sawing &amp; Pressing<small>切锯割刨轧压类</small></span><b>10</b></button>
+    <button class="cat" data-c="WASH"><span>Washing, Thawing &amp; Cooling<small>解冻清洗清理除杂冷却类</small></span><b>14</b></button>
+    <button class="cat" data-c="DRY"><span>Dewatering &amp; Drying<small>沥水风干烘干类</small></span><b>5</b></button>
+    <button class="cat" data-c="MIX"><span>Mixing, Soaking &amp; Tumbling<small>搅拌泡药滚揉类</small></span><b>14</b></button>
+    <button class="cat" data-c="CONV"><span>Conveying &amp; Lifting<small>输送提升卸货送废料类</small></span><b>15</b></button>
+    <button class="cat" data-c="PK"><span>Weighing, Traying &amp; Packing<small>理料排盒打包称重类</small></span><b>33</b></button>
+    <button class="cat" data-c="FORM"><span>Shaping, Pressing &amp; Skewering<small>定型整形压平压模穿串类</small></span><b>4</b></button>
+    <button class="cat" data-c="STER"><span>Sterilising &amp; Dust Removal<small>杀菌消毒除尘类</small></span><b>2</b></button>
+    <button class="cat" data-c="QC"><span>Quality Inspection<small>质检类</small></span><b>3</b></button>
+    <button class="cat" data-c="COLD"><span>Chilled Holding<small>冰鲜养护恒温类</small></span><b>4</b></button>
+    <button class="cat" data-c="AUTO"><span>Automation &amp; Smart Systems<small>自动智能系统定制类</small></span><b>2</b></button>
+    <button class="cat" data-c="GEN"><span>Basin Processing<small>盆类加工</small></span><b>2</b></button>
+  </aside>
+  <main>
+    <div class="intro">
+      <h1>Equipment catalog<small>设备总目录 · 共 260 种机型，20 个门类</small></h1>
+      <div class="count"><b id="shown">260</b> models shown · <span style="color:var(--teal)">&#9654;</span> click to play video</div>
+    </div>
+    <div class="grid" id="grid">
+<article class="card" data-cat="ICE" data-k="glazing (manual push-frame) machine 包冰槽（手动推框式）" data-v=""><div class="thumb"><img src="assets/img/p001.jpg" alt="Glazing (Manual Push-frame) Machine" loading="lazy"></div><div class="meta"><h3><em>Glazing (Manual Push-frame) Machine</em>包冰槽（手动推框式）</h3></div></article>
+<article class="card" data-cat="ICE" data-k="glazing (mesh belt conveying) 包冰槽（网带输送式）" data-v=""><div class="thumb"><img src="assets/img/p002.jpg" alt="Glazing (Mesh Belt Conveying)" loading="lazy"></div><div class="meta"><h3><em>Glazing (Mesh Belt Conveying)</em>包冰槽（网带输送式）</h3></div></article>
+<article class="card" data-cat="ICE" data-k="glazing conveyor belt 包冰输送带（循环流水式）" data-v=""><div class="thumb"><img src="assets/img/p004.jpg" alt="Glazing Conveyor Belt" loading="lazy"></div><div class="meta"><h3><em>Glazing Conveyor Belt</em>包冰输送带（循环流水式）</h3></div></article>
+<article class="card" data-cat="ICE" data-k="glazing machine (ice crushing) 包冰衣机（加碎冰式）" data-v=""><div class="thumb"><img src="assets/img/p005.jpg" alt="Glazing Machine (Ice Crushing)" loading="lazy"></div><div class="meta"><h3><em>Glazing Machine (Ice Crushing)</em>包冰衣机（加碎冰式）</h3></div></article>
+<article class="card" data-cat="ICE" data-k="glazing machine 包冰衣机（制冷管式）" data-v=""><div class="thumb"><img src="assets/img/p006.jpg" alt="Glazing Machine" loading="lazy"></div><div class="meta"><h3><em>Glazing Machine</em>包冰衣机（制冷管式）</h3></div></article>
+<article class="card" data-cat="ICE" data-k="water adding glazing spraying conveyor belt 加水包冰喷雾输送带" data-v=""><div class="thumb"><img src="assets/img/p007.jpg" alt="Water Adding Glazing Spraying Conveyor Belt" loading="lazy"></div><div class="meta"><h3><em>Water Adding Glazing Spraying Conveyor Belt</em>加水包冰喷雾输送带</h3></div></article>
+<article class="card" data-cat="ICE" data-k="patting beating quick freezing anti-sticking unit 拍打敲打速冻后黏连装置" data-v=""><div class="thumb"><img src="assets/img/p008.jpg" alt="Patting Beating Quick Freezing Anti-sticking Unit" loading="lazy"></div><div class="meta"><h3><em>Patting Beating Quick Freezing Anti-sticking Unit</em>拍打敲打速冻后黏连装置</h3></div></article>
+<article class="card" data-cat="ICE" data-k="beating glazing anti-sticking unit 上下捶打包冰粘连装置" data-v=""><div class="thumb"><img src="assets/img/p009.jpg" alt="Beating Glazing Anti-sticking Unit" loading="lazy"></div><div class="meta"><h3><em>Beating Glazing Anti-sticking Unit</em>上下捶打包冰粘连装置</h3></div></article>
+<article class="card" data-cat="ICE" data-k="quick freezing glazing de-clumping draining unit 速冻后包冰后震散沥水装置" data-v=""><div class="thumb"><img src="assets/img/p010.jpg" alt="Quick Freezing Glazing De-clumping Draining Unit" loading="lazy"></div><div class="meta"><h3><em>Quick Freezing Glazing De-clumping Draining Unit</em>速冻后包冰后震散沥水装置</h3></div></article>
+<article class="card" data-cat="ICE" data-k="ice crusher 碎冰机（升降式）" data-v=""><div class="thumb"><img src="assets/img/p011.jpg" alt="Ice crusher" loading="lazy"></div><div class="meta"><h3><em>Ice crusher</em>碎冰机（升降式）</h3></div></article>
+<article class="card" data-cat="ICE" data-k="ice crushing combined machine 碎冰提升一体机" data-v=""><div class="thumb"><img src="assets/img/p012.jpg" alt="Ice Crushing Combined Machine" loading="lazy"></div><div class="meta"><h3><em>Ice Crushing Combined Machine</em>碎冰提升一体机</h3></div></article>
+<article class="card" data-cat="ICE" data-k="vibrating spraying glazing machine 震动喷雾包冰机" data-v=""><div class="thumb"><img src="assets/img/p013.jpg" alt="Vibrating Spraying Glazing Machine" loading="lazy"></div><div class="meta"><h3><em>Vibrating Spraying Glazing Machine</em>震动喷雾包冰机</h3></div></article>
+<article class="card" data-cat="GR" data-k="weighing machine (poke-type) 秤重分规格机（拨杆式）" data-v=""><div class="thumb"><img src="assets/img/p015.jpg" alt="Weighing Machine (Poke-type)" loading="lazy"></div><div class="meta"><h3><em>Weighing Machine (Poke-type)</em>秤重分规格机（拨杆式）</h3></div></article>
+<article class="card" data-cat="GR" data-k="weighing machine (spiral hopper) 秤重分规格机（螺旋料盒式）" data-v=""><div class="thumb"><img src="assets/img/p016.jpg" alt="Weighing Machine (Spiral Hopper)" loading="lazy"></div><div class="meta"><h3><em>Weighing Machine (Spiral Hopper)</em>秤重分规格机（螺旋料盒式）</h3></div></article>
+<article class="card" data-cat="GR" data-k="weighing machine (direct-feed) 秤重分规格机（直送式）" data-v=""><div class="thumb"><img src="assets/img/p017.jpg" alt="Weighing Machine (Direct-feed)" loading="lazy"></div><div class="meta"><h3><em>Weighing Machine (Direct-feed)</em>秤重分规格机（直送式）</h3></div></article>
+<article class="card" data-cat="GR" data-k="colour sorter 色选机" data-v=""><div class="thumb"><img src="assets/img/p018.jpg" alt="Colour Sorter" loading="lazy"></div><div class="meta"><h3><em>Colour Sorter</em>色选机</h3></div></article>
+<article class="card" data-cat="GR" data-k="sizing machine (perforated plate rotary cage) 筛选机（孔板转笼式）" data-v=""><div class="thumb"><img src="assets/img/p019.jpg" alt="Sizing Machine (Perforated Plate Rotary Cage)" loading="lazy"></div><div class="meta"><h3><em>Sizing Machine (Perforated Plate Rotary Cage)</em>筛选机（孔板转笼式）</h3></div></article>
+<article class="card" data-cat="GR" data-k="sizing machine (continuous drum) 筛选机（连续滚筒式）" data-v=""><div class="thumb"><img src="assets/img/p020.jpg" alt="Sizing Machine (Continuous Drum)" loading="lazy"></div><div class="meta"><h3><em>Sizing Machine (Continuous Drum)</em>筛选机（连续滚筒式）</h3></div></article>
+<article class="card" data-cat="GR" data-k="sorting conveyor belt 挑选输送带" data-v=""><div class="thumb"><img src="assets/img/p022.jpg" alt="Sorting Conveyor Belt" loading="lazy"></div><div class="meta"><h3><em>Sorting Conveyor Belt</em>挑选输送带</h3></div></article>
+<article class="card" data-cat="GR" data-k="vibrating screening machine 震动大小筛选机" data-v=""><div class="thumb"><img src="assets/img/p023.jpg" alt="Vibrating screening machine" loading="lazy"></div><div class="meta"><h3><em>Vibrating screening machine</em>震动大小筛选机</h3></div></article>
+<article class="card" data-cat="GR" data-k="vibrating oscillating sizing machine 震动摇摆大小筛选机" data-v=""><div class="thumb"><img src="assets/img/p024.jpg" alt="Vibrating Oscillating Sizing Machine" loading="lazy"></div><div class="meta"><h3><em>Vibrating Oscillating Sizing Machine</em>震动摇摆大小筛选机</h3></div></article>
+<article class="card" data-cat="GR" data-k="rejecter 左右错误剔除机" data-v=""><div class="thumb"><img src="assets/img/p025.jpg" alt="Rejecter" loading="lazy"></div><div class="meta"><h3><em>Rejecter</em>左右错误剔除机</h3></div></article>
+<article class="card" data-cat="GR" data-k="x-ray sorting machine x光杂物挑选机" data-v=""><div class="thumb"><img src="assets/img/p026.jpg" alt="X-Ray Sorting Machine" loading="lazy"></div><div class="meta"><h3><em>X-Ray Sorting Machine</em>X光杂物挑选机</h3></div></article>
+<article class="card" data-cat="MIX" data-k="stuffing mixer 拌馅机" data-v=""><div class="thumb"><img src="assets/img/p028.jpg" alt="Stuffing Mixer" loading="lazy"></div><div class="meta"><h3><em>Stuffing Mixer</em>拌馅机</h3></div></article>
+<article class="card" data-cat="MIX" data-k="surimi grinder machine 打浆机" data-v=""><div class="thumb"><img src="assets/img/p029.jpg" alt="Surimi Grinder Machine" loading="lazy"></div><div class="meta"><h3><em>Surimi Grinder Machine</em>打浆机</h3></div></article>
+<article class="card" data-cat="MIX" data-k="surimi grinder machine 打浆机" data-v=""><div class="thumb"><img src="assets/img/p030.jpg" alt="Surimi Grinder Machine" loading="lazy"></div><div class="meta"><h3><em>Surimi Grinder Machine</em>打浆机</h3></div></article>
+<article class="card" data-cat="MIX" data-k="surimi grinder (refrigerated) machine 打浆机（制冷式）" data-v=""><div class="thumb"><img src="assets/img/p031.jpg" alt="Surimi Grinder (Refrigerated) Machine" loading="lazy"></div><div class="meta"><h3><em>Surimi Grinder (Refrigerated) Machine</em>打浆机（制冷式）</h3></div></article>
+<article class="card" data-cat="MIX" data-k="tumbler side-tipping machine 滚揉机侧翻式" data-v=""><div class="thumb"><img src="assets/img/p033.jpg" alt="Tumbler Side-tipping Machine" loading="lazy"></div><div class="meta"><h3><em>Tumbler Side-tipping Machine</em>滚揉机侧翻式</h3></div></article>
+<article class="card" data-cat="MIX" data-k="tumbler refrigerated machine 滚揉机带制冷式" data-v=""><div class="thumb"><img src="assets/img/p034.jpg" alt="Tumbler Refrigerated Machine" loading="lazy"></div><div class="meta"><h3><em>Tumbler Refrigerated Machine</em>滚揉机带制冷式</h3></div></article>
+<article class="card" data-cat="MIX" data-k="constant-temperature vacuum tumbler machine 恒温真空滚揉机" data-v=""><div class="thumb"><img src="assets/img/p036.jpg" alt="Constant-temperature Vacuum Tumbler Machine" loading="lazy"></div><div class="meta"><h3><em>Constant-temperature Vacuum Tumbler Machine</em>恒温真空滚揉机</h3></div></article>
+<article class="card" data-cat="MIX" data-k="vacuum tumbler machine 横卧式真空滚揉机" data-v=""><div class="thumb"><img src="assets/img/p037.jpg" alt="Vacuum Tumbler Machine" loading="lazy"></div><div class="meta"><h3><em>Vacuum Tumbler Machine</em>横卧式真空滚揉机</h3></div></article>
+<article class="card" data-cat="MIX" data-k="chemical soaking insulated tank mixer 泡药保温桶搅拌机" data-v=""><div class="thumb"><img src="assets/img/p039.jpg" alt="Chemical Soaking Insulated Tank Mixer" loading="lazy"></div><div class="meta"><h3><em>Chemical Soaking Insulated Tank Mixer</em>泡药保温桶搅拌机</h3></div></article>
+<article class="card" data-cat="MIX" data-k="tumbler machine 斜卧敞开式滚揉机" data-v=""><div class="thumb"><img src="assets/img/p040.jpg" alt="Tumbler Machine" loading="lazy"></div><div class="meta"><h3><em>Tumbler Machine</em>斜卧敞开式滚揉机</h3></div></article>
+<article class="card" data-cat="MIX" data-k="vacuum tumbler machine 斜卧式真空滚揉机" data-v=""><div class="thumb"><img src="assets/img/p041.jpg" alt="Vacuum Tumbler Machine" loading="lazy"></div><div class="meta"><h3><em>Vacuum Tumbler Machine</em>斜卧式真空滚揉机</h3></div></article>
+<article class="card" data-cat="MIX" data-k="bowl chopper 斩拌机40型" data-v=""><div class="thumb"><img src="assets/img/p043.jpg" alt="Bowl Chopper" loading="lazy"></div><div class="meta"><h3><em>Bowl Chopper</em>斩拌机40型</h3></div></article>
+<article class="card" data-cat="MIX" data-k="vacuum agitator 真空双轴搅拌机" data-v=""><div class="thumb"><img src="assets/img/p044.jpg" alt="Vacuum agitator" loading="lazy"></div><div class="meta"><h3><em>Vacuum agitator</em>真空双轴搅拌机</h3></div></article>
+<article class="card" data-cat="MIX" data-k="refrigerated surimi grinder machine 制冷式打浆机" data-v=""><div class="thumb"><img src="assets/img/p045.jpg" alt="Refrigerated Surimi Grinder Machine" loading="lazy"></div><div class="meta"><h3><em>Refrigerated Surimi Grinder Machine</em>制冷式打浆机</h3></div></article>
+<article class="card" data-cat="WASH" data-k="drum spiral washer 滚筒螺旋式清洗机" data-v=""><div class="thumb"><img src="assets/img/p047.jpg" alt="Drum Spiral Washer" loading="lazy"></div><div class="meta"><h3><em>Drum Spiral Washer</em>滚筒螺旋式清洗机</h3></div></article>
+<article class="card" data-cat="WASH" data-k="basket washer 篮筐类清洗机" data-v=""><div class="thumb"><img src="assets/img/p048.jpg" alt="Basket Washer" loading="lazy"></div><div class="meta"><h3><em>Basket Washer</em>篮筐类清洗机</h3></div></article>
+<article class="card" data-cat="WASH" data-k="washer 毛辊槽式清洗机" data-v=""><div class="thumb"><img src="assets/img/p049.jpg" alt="Washer" loading="lazy"></div><div class="meta"><h3><em>Washer</em>毛辊槽式清洗机</h3></div></article>
+<article class="card" data-cat="WASH" data-k="conveying washer 毛辊输送清洗机" data-v=""><div class="thumb"><img src="assets/img/p050.jpg" alt="Conveying Washer" loading="lazy"></div><div class="meta"><h3><em>Conveying Washer</em>毛辊输送清洗机</h3></div></article>
+<article class="card" data-cat="WASH" data-k="tray washer 盘碗类清洗机" data-v=""><div class="thumb"><img src="assets/img/p051.jpg" alt="Tray Washer" loading="lazy"></div><div class="meta"><h3><em>Tray Washer</em>盘碗类清洗机</h3></div></article>
+<article class="card" data-cat="WASH" data-k="high pressure cleaning elevator 汽泡高压清洗提升机" data-v=""><div class="thumb"><img src="assets/img/p053.jpg" alt="High pressure cleaning elevator" loading="lazy"></div><div class="meta"><h3><em>High pressure cleaning elevator</em>汽泡高压清洗提升机</h3></div></article>
+<article class="card" data-cat="WASH" data-k="bubble washing machine 汽泡清洗池" data-v=""><div class="thumb"><img src="assets/img/p054.jpg" alt="Bubble Washing Machine" loading="lazy"></div><div class="meta"><h3><em>Bubble Washing Machine</em>汽泡清洗池</h3></div></article>
+<article class="card" data-cat="WASH" data-k="washing thawing machine 清洗解冻槽" data-v=""><div class="thumb"><img src="assets/img/p055.jpg" alt="Washing Thawing Machine" loading="lazy"></div><div class="meta"><h3><em>Washing Thawing Machine</em>清洗解冻槽</h3></div></article>
+<article class="card" data-cat="WASH" data-k="bubble denning elevator 升降式汽泡清洗提升机" data-v=""><div class="thumb"><img src="assets/img/p056.jpg" alt="Bubble denning elevator" loading="lazy"></div><div class="meta"><h3><em>Bubble denning elevator</em>升降式汽泡清洗提升机</h3></div></article>
+<article class="card" data-cat="WASH" data-k="shrimp drum machine 小龙虾滚筒筛选小虾及杂物机" data-v=""><div class="thumb"><img src="assets/img/p057.jpg" alt="Shrimp Drum Machine" loading="lazy"></div><div class="meta"><h3><em>Shrimp Drum Machine</em>小龙虾滚筒筛选小虾及杂物机</h3></div></article>
+<article class="card" data-cat="WASH" data-k="circulating water defreezing machine 循环水解冻提升机" data-v=""><div class="thumb"><img src="assets/img/p058.jpg" alt="Circulating water defreezing machine" loading="lazy"></div><div class="meta"><h3><em>Circulating water defreezing machine</em>循环水解冻提升机</h3></div></article>
+<article class="card" data-cat="WASH" data-k="bubble washer 盐磨气泡抛甩清洗机" data-v=""><div class="thumb"><img src="assets/img/p059.jpg" alt="Bubble Washer" loading="lazy"></div><div class="meta"><h3><em>Bubble Washer</em>盐磨气泡抛甩清洗机</h3></div></article>
+<article class="card" data-cat="WASH" data-k="oscillating washer 摇摆式清洗机" data-v=""><div class="thumb"><img src="assets/img/p060.jpg" alt="Oscillating Washer" loading="lazy"></div><div class="meta"><h3><em>Oscillating Washer</em>摇摆式清洗机</h3></div></article>
+<article class="card" data-cat="WASH" data-k="vibrating washer 震动式直冲清洗机" data-v=""><div class="thumb"><img src="assets/img/p061.jpg" alt="Vibrating Washer" loading="lazy"></div><div class="meta"><h3><em>Vibrating Washer</em>震动式直冲清洗机</h3></div></article>
+<article class="card" data-cat="PK" data-k="weighing conveyor belt 称重输送带" data-v=""><div class="thumb"><img src="assets/img/p063.jpg" alt="Weighing Conveyor Belt" loading="lazy"></div><div class="meta"><h3><em>Weighing Conveyor Belt</em>称重输送带</h3></div></article>
+<article class="card" data-cat="PK" data-k="skewering machine 穿串机" data-v=""><div class="thumb"><img src="assets/img/p064.jpg" alt="Skewering Machine" loading="lazy"></div><div class="meta"><h3><em>Skewering Machine</em>穿串机</h3></div></article>
+<article class="card" data-cat="PK" data-k="tray conveyor belt 排盘输送带" data-v=""><div class="thumb"><img src="assets/img/p065.jpg" alt="Tray Conveyor Belt" loading="lazy"></div><div class="meta"><h3><em>Tray Conveyor Belt</em>排盘输送带</h3></div></article>
+<article class="card" data-cat="PK" data-k="rotary material distributor 散料辅助旋转装置" data-v=""><div class="thumb"><img src="assets/img/p066.jpg" alt="Rotary Material Distributor" loading="lazy"></div><div class="meta"><h3><em>Rotary Material Distributor</em>散料辅助旋转装置</h3></div></article>
+<article class="card" data-cat="PK" data-k="packing conveyor belt 装盒打包输送带" data-v=""><div class="thumb"><img src="assets/img/p067.jpg" alt="Packing Conveyor Belt" loading="lazy"></div><div class="meta"><h3><em>Packing Conveyor Belt</em>装盒打包输送带</h3></div></article>
+<article class="card" data-cat="DRY" data-k="cooling conveyor belt 抽吸冷却输送带" data-v=""><div class="thumb"><img src="assets/img/p070.jpg" alt="Cooling Conveyor Belt" loading="lazy"></div><div class="meta"><h3><em>Cooling Conveyor Belt</em>抽吸冷却输送带</h3></div></article>
+<article class="card" data-cat="DRY" data-k="dryer 热风烘干机" data-v=""><div class="thumb"><img src="assets/img/p071.jpg" alt="Dryer" loading="lazy"></div><div class="meta"><h3><em>Dryer</em>热风烘干机</h3></div></article>
+<article class="card" data-cat="DRY" data-k="dewatering machine 甩干机" data-v=""><div class="thumb"><img src="assets/img/p072.jpg" alt="Dewatering Machine" loading="lazy"></div><div class="meta"><h3><em>Dewatering Machine</em>甩干机</h3></div></article>
+<article class="card" data-cat="DRY" data-k="water extractor 脱水机连续式" data-v=""><div class="thumb"><img src="assets/img/p073.jpg" alt="Water Extractor" loading="lazy"></div><div class="meta"><h3><em>Water Extractor</em>脱水机连续式</h3></div></article>
+<article class="card" data-cat="DRY" data-k="vibrating draining air drying conveyor belt 震动沥水风干输送带" data-v=""><div class="thumb"><img src="assets/img/p074.jpg" alt="Vibrating Draining Air Drying Conveyor Belt" loading="lazy"></div><div class="meta"><h3><em>Vibrating Draining Air Drying Conveyor Belt</em>震动沥水风干输送带</h3></div></article>
+<article class="card" data-cat="CUT" data-k="meat grinder machine 绞肉机" data-v=""><div class="thumb"><img src="assets/img/p075.jpg" alt="Meat Grinder Machine" loading="lazy"></div><div class="meta"><h3><em>Meat Grinder Machine</em>绞肉机</h3></div></article>
+<article class="card" data-cat="CUT" data-k="flesh seperator 采蟹肉机" data-v=""><div class="thumb"><img src="assets/img/p077.jpg" alt="Flesh Seperator" loading="lazy"></div><div class="meta"><h3><em>Flesh Seperator</em>采蟹肉机</h3></div></article>
+<article class="card" data-cat="CUT" data-k="spiral snail tail cutter 钉螺切尾机" data-v=""><div class="thumb"><img src="assets/img/p078.jpg" alt="Spiral Snail Tail Cutter" loading="lazy"></div><div class="meta"><h3><em>Spiral Snail Tail Cutter</em>钉螺切尾机</h3></div></article>
+<article class="card" data-cat="CUT" data-k="conveyor belt 定位鸡脚牛蛙类切割输送带" data-v=""><div class="thumb"><img src="assets/img/p079.jpg" alt="Conveyor Belt" loading="lazy"></div><div class="meta"><h3><em>Conveyor Belt</em>定位鸡脚牛蛙类切割输送带</h3></div></article>
+<article class="card" data-cat="CUT" data-k="meat grinder machine 绞肉机" data-v=""><div class="thumb"><img src="assets/img/p080.jpg" alt="Meat Grinder Machine" loading="lazy"></div><div class="meta"><h3><em>Meat Grinder Machine</em>绞肉机</h3></div></article>
+<article class="card" data-cat="CUT" data-k="slicing machine 柠檬切片机" data-v=""><div class="thumb"><img src="assets/img/p082.jpg" alt="Slicing Machine" loading="lazy"></div><div class="meta"><h3><em>Slicing Machine</em>柠檬切片机</h3></div></article>
+<article class="card" data-cat="CUT" data-k="frozen meat flaker 刨冻肉机" data-v=""><div class="thumb"><img src="assets/img/p083.jpg" alt="Frozen Meat Flaker" loading="lazy"></div><div class="meta"><h3><em>Frozen Meat Flaker</em>刨冻肉机</h3></div></article>
+<article class="card" data-cat="CUT" data-k="meat slicer 刨肉机" data-v=""><div class="thumb"><img src="assets/img/p084.jpg" alt="Meat Slicer" loading="lazy"></div><div class="meta"><h3><em>Meat Slicer</em>刨肉机</h3></div></article>
+<article class="card" data-cat="CUT" data-k="dicer machine 切条切花切段切丁机" data-v=""><div class="thumb"><img src="assets/img/p085.jpg" alt="Dicer Machine" loading="lazy"></div><div class="meta"><h3><em>Dicer Machine</em>切条切花切段切丁机</h3></div></article>
+<article class="card" data-cat="CUT" data-k="bowl chopper 斩拌机" data-v=""><div class="thumb"><img src="assets/img/p086.jpg" alt="Bowl Chopper" loading="lazy"></div><div class="meta"><h3><em>Bowl Chopper</em>斩拌机</h3></div></article>
+<article class="card" data-cat="COOK" data-k="cooling elevator 制冷冷却提升机" data-v=""><div class="thumb"><img src="assets/img/p087.jpg" alt="Cooling Elevator" loading="lazy"></div><div class="meta"><h3><em>Cooling Elevator</em>制冷冷却提升机</h3></div></article>
+<article class="card" data-cat="COOK" data-k="bag heat-sealing machine 包装袋烫锁机" data-v=""><div class="thumb"><img src="assets/img/p089.jpg" alt="Bag Heat-sealing Machine" loading="lazy"></div><div class="meta"><h3><em>Bag Heat-sealing Machine</em>包装袋烫锁机</h3></div></article>
+<article class="card" data-cat="COOK" data-k="cooker 常规型蒸煮机" data-v=""><div class="thumb"><img src="assets/img/p090.jpg" alt="Cooker" loading="lazy"></div><div class="meta"><h3><em>Cooker</em>常规型蒸煮机</h3></div></article>
+<article class="card" data-cat="COOK" data-k="frying machine 方形油炸提升槽" data-v=""><div class="thumb"><img src="assets/img/p091.jpg" alt="Frying Machine" loading="lazy"></div><div class="meta"><h3><em>Frying Machine</em>方形油炸提升槽</h3></div></article>
+<article class="card" data-cat="COOK" data-k="efficient steam cooking machine 节能型蒸煮机" data-v=""><div class="thumb"><img src="assets/img/p092.jpg" alt="Efficient steam cooking machine" loading="lazy"></div><div class="meta"><h3><em>Efficient steam cooking machine</em>节能型蒸煮机</h3></div></article>
+<article class="card" data-cat="COOK" data-k="cooling elevator 冷却提升机" data-v=""><div class="thumb"><img src="assets/img/p093.jpg" alt="Cooling Elevator" loading="lazy"></div><div class="meta"><h3><em>Cooling Elevator</em>冷却提升机</h3></div></article>
+<article class="card" data-cat="COOK" data-k="cooling elevator (ice type) 冷却提升机（碎冰式）" data-v=""><div class="thumb"><img src="assets/img/p094.jpg" alt="Cooling Elevator (Ice Type)" loading="lazy"></div><div class="meta"><h3><em>Cooling Elevator (Ice Type)</em>冷却提升机（碎冰式）</h3></div></article>
+<article class="card" data-cat="COOK" data-k="water boiling combined machine 水煮槽提升一体机" data-v=""><div class="thumb"><img src="assets/img/p096.jpg" alt="Water Boiling Combined Machine" loading="lazy"></div><div class="meta"><h3><em>Water Boiling Combined Machine</em>水煮槽提升一体机</h3></div></article>
+<article class="card" data-cat="COOK" data-k="boiling machine (tunnel-type) 水煮机（隧道式盖板型+蒸汽锅炉）" data-v=""><div class="thumb"><img src="assets/img/p097.jpg" alt="Boiling Machine (Tunnel-type)" loading="lazy"></div><div class="meta"><h3><em>Boiling Machine (Tunnel-type)</em>水煮机（隧道式盖板型+蒸汽锅炉）</h3></div></article>
+<article class="card" data-cat="COOK" data-k="boiling machine (tunnel-type lifting) 水煮机（隧道式升降式+蒸汽锅炉）" data-v=""><div class="thumb"><img src="assets/img/p098.jpg" alt="Boiling Machine (Tunnel-type Lifting)" loading="lazy"></div><div class="meta"><h3><em>Boiling Machine (Tunnel-type Lifting)</em>水煮机（隧道式升降式+蒸汽锅炉）</h3></div></article>
+<article class="card" data-cat="COOK" data-k="shaping boiling machine 丸子类定型水煮机" data-v=""><div class="thumb"><img src="assets/img/p100.jpg" alt="Shaping Boiling Machine" loading="lazy"></div><div class="meta"><h3><em>Shaping Boiling Machine</em>丸子类定型水煮机</h3></div></article>
+<article class="card" data-cat="SH" data-k="grading shrimp drum grader 分选虾规格滚筒式分级机" data-v=""><div class="thumb"><img src="assets/img/p103.jpg" alt="Grading Shrimp Drum Grader" loading="lazy"></div><div class="meta"><h3><em>Grading Shrimp Drum Grader</em>分选虾规格滚筒式分级机</h3></div></article>
+<article class="card" data-cat="SH" data-k="thawing &amp; washing elevator 解冻清洗提升机" data-v=""><div class="thumb"><img src="assets/img/p104.jpg" alt="Thawing &amp; Washing Elevator" loading="lazy"></div><div class="meta"><h3><em>Thawing &amp; Washing Elevator</em>解冻清洗提升机</h3></div></article>
+<article class="card" data-cat="SH" data-k="shrimp tenderiser machine 敲虾机" data-v=""><div class="thumb"><img src="assets/img/p105.jpg" alt="Shrimp Tenderiser Machine" loading="lazy"></div><div class="meta"><h3><em>Shrimp Tenderiser Machine</em>敲虾机</h3></div></article>
+<article class="card" data-cat="SH" data-k="flesh seperator 虾采肉泥机" data-v=""><div class="thumb"><img src="assets/img/p106.jpg" alt="Flesh Seperator" loading="lazy"></div><div class="meta"><h3><em>Flesh Seperator</em>虾采肉泥机</h3></div></article>
+<article class="card" data-cat="SH" data-k="shrimp back-opening machine 虾开背机" data-v=""><div class="thumb"><img src="assets/img/p107.jpg" alt="Shrimp Back-opening Machine" loading="lazy"></div><div class="meta"><h3><em>Shrimp Back-opening Machine</em>虾开背机</h3></div></article>
+<article class="card" data-cat="SH" data-k="shrimp back-opening gutting shelling machine 虾开背去肠剥壳机" data-v=""><div class="thumb"><img src="assets/img/p108.jpg" alt="Shrimp Back-Opening Gutting Shelling Machine" loading="lazy"></div><div class="meta"><h3><em>Shrimp Back-Opening Gutting Shelling Machine</em>虾开背去肠剥壳机</h3></div></article>
+<article class="card" data-cat="SH" data-k="shrimp belly-opening machine 虾开肚开腹寿司虾机" data-v=""><div class="thumb"><img src="assets/img/p109.jpg" alt="Shrimp Belly-Opening Machine" loading="lazy"></div><div class="meta"><h3><em>Shrimp Belly-Opening Machine</em>虾开肚开腹寿司虾机</h3></div></article>
+<article class="card" data-cat="SH" data-k="peeled shrimp grader 虾仁分选机" data-v=""><div class="thumb"><img src="assets/img/p110.jpg" alt="Peeled Shrimp Grader" loading="lazy"></div><div class="meta"><h3><em>Peeled Shrimp Grader</em>虾仁分选机</h3></div></article>
+<article class="card" data-cat="SH" data-k="peeled shrimp conveyor belt 虾仁切丁输送带" data-v=""><div class="thumb"><img src="assets/img/p111.jpg" alt="Peeled Shrimp Conveyor Belt" loading="lazy"></div><div class="meta"><h3><em>Peeled Shrimp Conveyor Belt</em>虾仁切丁输送带</h3></div></article>
+<article class="card" data-cat="SH" data-k="peeled shrimp washing machine 虾仁清洗提升组合机" data-v=""><div class="thumb"><img src="assets/img/p112.jpg" alt="Peeled Shrimp Washing Machine" loading="lazy"></div><div class="meta"><h3><em>Peeled Shrimp Washing Machine</em>虾仁清洗提升组合机</h3></div></article>
+<article class="card" data-cat="SH" data-k="shrimp automatic shelling machine 虾自动剥壳机" data-v="assets/video/shrimp-peeling-line.mp4"><div class="thumb"><img src="assets/img/p113.jpg" alt="Shrimp Automatic Shelling Machine" loading="lazy"><i class="play">&#9654;</i></div><div class="meta"><h3><em>Shrimp Automatic Shelling Machine</em>虾自动剥壳机</h3></div></article>
+<article class="card" data-cat="SH" data-k="shrimp machine 压长虾机" data-v=""><div class="thumb"><img src="assets/img/p114.jpg" alt="Shrimp Machine" loading="lazy"></div><div class="meta"><h3><em>Shrimp Machine</em>压长虾机</h3></div></article>
+<article class="card" data-cat="SH" data-k="intelligent continuous dewatering draining machine 智能连续甩干沥水机" data-v=""><div class="thumb"><img src="assets/img/p115.jpg" alt="Intelligent Continuous Dewatering Draining Machine" loading="lazy"></div><div class="meta"><h3><em>Intelligent Continuous Dewatering Draining Machine</em>智能连续甩干沥水机</h3></div></article>
+<article class="card" data-cat="SQ" data-k="mixing machine 搅拌槽u型旋转式" data-v=""><div class="thumb"><img src="assets/img/p117.jpg" alt="Mixing Machine" loading="lazy"></div><div class="meta"><h3><em>Mixing Machine</em>搅拌槽U型旋转式</h3></div></article>
+<article class="card" data-cat="SQ" data-k="squid cutting machine 鱿鱼花枝卷切花机" data-v=""><div class="thumb"><img src="assets/img/p118.jpg" alt="Squid cutting machine" loading="lazy"></div><div class="meta"><h3><em>Squid cutting machine</em>鱿鱼花枝卷切花机</h3></div></article>
+<article class="card" data-cat="SQ" data-k="squid cuttlefish machine 鱿鱼墨鱼脚漂烫磨皮机" data-v=""><div class="thumb"><img src="assets/img/p119.jpg" alt="Squid Cuttlefish Machine" loading="lazy"></div><div class="meta"><h3><em>Squid Cuttlefish Machine</em>鱿鱼墨鱼脚漂烫磨皮机</h3></div></article>
+<article class="card" data-cat="SQ" data-k="squid cutting machine 鱿鱼切割机" data-v=""><div class="thumb"><img src="assets/img/p120.jpg" alt="Squid Cutting Machine" loading="lazy"></div><div class="meta"><h3><em>Squid Cutting Machine</em>鱿鱼切割机</h3></div></article>
+<article class="card" data-cat="SQ" data-k="squid skinning machine 鱿鱼去皮机" data-v=""><div class="thumb"><img src="assets/img/p121.jpg" alt="Squid Skinning Machine" loading="lazy"></div><div class="meta"><h3><em>Squid Skinning Machine</em>鱿鱼去皮机</h3></div></article>
+<article class="card" data-cat="SQ" data-k="automatic skinning machine 鱿鱼自动去皮机" data-v=""><div class="thumb"><img src="assets/img/p122.jpg" alt="Automatic skinning machine" loading="lazy"></div><div class="meta"><h3><em>Automatic skinning machine</em>鱿鱼自动去皮机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish forming machine 鱼饼成型机" data-v=""><div class="thumb"><img src="assets/img/p123.jpg" alt="Fish Forming Machine" loading="lazy"></div><div class="meta"><h3><em>Fish Forming Machine</em>鱼饼成型机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="scaler (drum) 打鳞机（滚筒式）" data-v=""><div class="thumb"><img src="assets/img/p126.jpg" alt="Scaler (Drum)" loading="lazy"></div><div class="meta"><h3><em>Scaler (Drum)</em>打鳞机（滚筒式）</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish scaling machine 带鱼去鳞机" data-v=""><div class="thumb"><img src="assets/img/p127.jpg" alt="Fish scaling machine" loading="lazy"></div><div class="meta"><h3><em>Fish scaling machine</em>带鱼去鳞机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="high-pressure scaler 高压水冲去鳞机" data-v=""><div class="thumb"><img src="assets/img/p128.jpg" alt="High-pressure Scaler" loading="lazy"></div><div class="meta"><h3><em>High-pressure Scaler</em>高压水冲去鳞机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="drum grader (fish) 滚筒分选机（短条鱼）" data-v=""><div class="thumb"><img src="assets/img/p129.jpg" alt="Drum Grader (Fish)" loading="lazy"></div><div class="meta"><h3><em>Drum Grader (Fish)</em>滚筒分选机（短条鱼）</h3></div></article>
+<article class="card" data-cat="FISH" data-k="drum grader (fish) 滚筒分选机（鱼初选）" data-v=""><div class="thumb"><img src="assets/img/p130.jpg" alt="Drum Grader (Fish)" loading="lazy"></div><div class="meta"><h3><em>Drum Grader (Fish)</em>滚筒分选机（鱼初选）</h3></div></article>
+<article class="card" data-cat="FISH" data-k="drum grader (fish grading) 滚筒分选机（长条鱼分选）" data-v=""><div class="thumb"><img src="assets/img/p131.jpg" alt="Drum Grader (Fish Grading)" loading="lazy"></div><div class="meta"><h3><em>Drum Grader (Fish Grading)</em>滚筒分选机（长条鱼分选）</h3></div></article>
+<article class="card" data-cat="FISH" data-k="drum tunnel-type scaler 滚筒隧道式打鳞机" data-v=""><div class="thumb"><img src="assets/img/p132.jpg" alt="Drum Tunnel-type Scaler" loading="lazy"></div><div class="meta"><h3><em>Drum Tunnel-type Scaler</em>滚筒隧道式打鳞机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="washer 黑膜清洗机" data-v=""><div class="thumb"><img src="assets/img/p133.jpg" alt="Washer" loading="lazy"></div><div class="meta"><h3><em>Washer</em>黑膜清洗机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish combined machine 金鲳鱼切花切段一体机" data-v=""><div class="thumb"><img src="assets/img/p134.jpg" alt="Fish Combined Machine" loading="lazy"></div><div class="meta"><h3><em>Fish Combined Machine</em>金鲳鱼切花切段一体机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish machine 锯鱼头骨机" data-v=""><div class="thumb"><img src="assets/img/p135.jpg" alt="Fish Machine" loading="lazy"></div><div class="meta"><h3><em>Fish Machine</em>锯鱼头骨机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish machine 孔雀鱼功夫鱼切花机" data-v=""><div class="thumb"><img src="assets/img/p136.jpg" alt="Fish Machine" loading="lazy"></div><div class="meta"><h3><em>Fish Machine</em>孔雀鱼功夫鱼切花机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="scaler 毛棍槽式打鳞机" data-v=""><div class="thumb"><img src="assets/img/p137.jpg" alt="Scaler" loading="lazy"></div><div class="meta"><h3><em>Scaler</em>毛棍槽式打鳞机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="skin &amp; membrane removing machine 磨皮磨膜机" data-v=""><div class="thumb"><img src="assets/img/p138.jpg" alt="Skin &amp; Membrane Removing Machine" loading="lazy"></div><div class="meta"><h3><em>Skin &amp; Membrane Removing Machine</em>磨皮磨膜机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="tray fish machine 盘龙鱼切割机" data-v=""><div class="thumb"><img src="assets/img/p139.jpg" alt="Tray Fish Machine" loading="lazy"></div><div class="meta"><h3><em>Tray Fish Machine</em>盘龙鱼切割机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish scaler 小鱼打鳞机" data-v=""><div class="thumb"><img src="assets/img/p140.jpg" alt="Fish Scaler" loading="lazy"></div><div class="meta"><h3><em>Fish Scaler</em>小鱼打鳞机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="slicing machine 斜切片机" data-v=""><div class="thumb"><img src="assets/img/p141.jpg" alt="Slicing Machine" loading="lazy"></div><div class="meta"><h3><em>Slicing Machine</em>斜切片机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish forming machine 鱼饼成型机" data-v=""><div class="thumb"><img src="assets/img/p142.jpg" alt="Fish Forming Machine" loading="lazy"></div><div class="meta"><h3><em>Fish Forming Machine</em>鱼饼成型机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish scaling combined machine 鱼除内脏去鳞一体机" data-v=""><div class="thumb"><img src="assets/img/p143.jpg" alt="Fish Scaling Combined Machine" loading="lazy"></div><div class="meta"><h3><em>Fish Scaling Combined Machine</em>鱼除内脏去鳞一体机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish machine 鱼大型计量秤" data-v=""><div class="thumb"><img src="assets/img/p144.jpg" alt="Fish Machine" loading="lazy"></div><div class="meta"><h3><em>Fish Machine</em>鱼大型计量秤</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish machine 鱼加工机械类" data-v=""><div class="thumb"><img src="assets/img/p145.jpg" alt="Fish Machine" loading="lazy"></div><div class="meta"><h3><em>Fish Machine</em>鱼加工机械类</h3></div></article>
+<article class="card" data-cat="FISH" data-k="shrimp back-opening machine 鱼开背机" data-v=""><div class="thumb"><img src="assets/img/p147.jpg" alt="Shrimp Back-opening Machine" loading="lazy"></div><div class="meta"><h3><em>Shrimp Back-opening Machine</em>鱼开背机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish belly-opening machine (fish) 鱼开肚机（鳗鱼）" data-v=""><div class="thumb"><img src="assets/img/p148.jpg" alt="Fish Belly-Opening Machine (Fish)" loading="lazy"></div><div class="meta"><h3><em>Fish Belly-Opening Machine (Fish)</em>鱼开肚机（鳗鱼）</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish belly-opening machine (fish) 鱼开肚机（小鱼）" data-v=""><div class="thumb"><img src="assets/img/p149.jpg" alt="Fish Belly-Opening Machine (Fish)" loading="lazy"></div><div class="meta"><h3><em>Fish Belly-Opening Machine (Fish)</em>鱼开肚机（小鱼）</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish belly-opening washer (fish) 鱼开肚清洗机（中大鱼）" data-v=""><div class="thumb"><img src="assets/img/p150.jpg" alt="Fish Belly-Opening Washer (Fish)" loading="lazy"></div><div class="meta"><h3><em>Fish Belly-Opening Washer (Fish)</em>鱼开肚清洗机（中大鱼）</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish belly-opening machine 鱼开肚洗内脏机" data-v=""><div class="thumb"><img src="assets/img/p151.jpg" alt="Fish Belly-Opening Machine" loading="lazy"></div><div class="meta"><h3><em>Fish Belly-Opening Machine</em>鱼开肚洗内脏机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish machine 鱼开片机" data-v=""><div class="thumb"><img src="assets/img/p152.jpg" alt="Fish Machine" loading="lazy"></div><div class="meta"><h3><em>Fish Machine</em>鱼开片机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish drum grader 鱼类滚筒式分选机" data-v=""><div class="thumb"><img src="assets/img/p153.jpg" alt="Fish Drum Grader" loading="lazy"></div><div class="meta"><h3><em>Fish Drum Grader</em>鱼类滚筒式分选机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish fillet skinning machine 鱼柳去皮机" data-v=""><div class="thumb"><img src="assets/img/p154.jpg" alt="Fish Fillet Skinning Machine" loading="lazy"></div><div class="meta"><h3><em>Fish Fillet Skinning Machine</em>鱼柳去皮机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish fillet skinning machine 鱼柳去皮机2" data-v=""><div class="thumb"><img src="assets/img/p155.jpg" alt="Fish Fillet Skinning Machine" loading="lazy"></div><div class="meta"><h3><em>Fish Fillet Skinning Machine</em>鱼柳去皮机2</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish machine 鱼内脏冲洗机" data-v=""><div class="thumb"><img src="assets/img/p156.jpg" alt="Fish Machine" loading="lazy"></div><div class="meta"><h3><em>Fish Machine</em>鱼内脏冲洗机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish strip cutter 鱼皮切条机" data-v=""><div class="thumb"><img src="assets/img/p157.jpg" alt="Fish Strip Cutter" loading="lazy"></div><div class="meta"><h3><em>Fish Strip Cutter</em>鱼皮切条机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish fillet machine 鱼片双飞切割机" data-v=""><div class="thumb"><img src="assets/img/p158.jpg" alt="Fish Fillet Machine" loading="lazy"></div><div class="meta"><h3><em>Fish Fillet Machine</em>鱼片双飞切割机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish machine 鱼鳍切割机" data-v=""><div class="thumb"><img src="assets/img/p160.jpg" alt="Fish Machine" loading="lazy"></div><div class="meta"><h3><em>Fish Machine</em>鱼鳍切割机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish segment cutter 鱼切段机" data-v=""><div class="thumb"><img src="assets/img/p161.jpg" alt="Fish Segment Cutter" loading="lazy"></div><div class="meta"><h3><em>Fish Segment Cutter</em>鱼切段机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish slicing machine 鱼切片去中骨机" data-v=""><div class="thumb"><img src="assets/img/p163.jpg" alt="Fish Slicing Machine" loading="lazy"></div><div class="meta"><h3><em>Fish Slicing Machine</em>鱼切片去中骨机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish head counting machine 鱼切头机" data-v=""><div class="thumb"><img src="assets/img/p164.jpg" alt="Fish Head Counting Machine" loading="lazy"></div><div class="meta"><h3><em>Fish Head Counting Machine</em>鱼切头机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish deheading &amp; tailing combined machine 鱼切头切尾吸内脏一体机" data-v=""><div class="thumb"><img src="assets/img/p165.jpg" alt="Fish Deheading &amp; Tailing Combined Machine" loading="lazy"></div><div class="meta"><h3><em>Fish Deheading &amp; Tailing Combined Machine</em>鱼切头切尾吸内脏一体机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish machine 鱼鳃旋取机" data-v=""><div class="thumb"><img src="assets/img/p166.jpg" alt="Fish Machine" loading="lazy"></div><div class="meta"><h3><em>Fish Machine</em>鱼鳃旋取机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="fish machine 鱼吸内脏机" data-v=""><div class="thumb"><img src="assets/img/p167.jpg" alt="Fish Machine" loading="lazy"></div><div class="meta"><h3><em>Fish Machine</em>鱼吸内脏机</h3></div></article>
+<article class="card" data-cat="FISH" data-k="refrigeration skinning machine 制冷式鱼柳去皮机" data-v=""><div class="thumb"><img src="assets/img/p169.jpg" alt="Refrigeration skinning machine" loading="lazy"></div><div class="meta"><h3><em>Refrigeration skinning machine</em>制冷式鱼柳去皮机</h3></div></article>
+<article class="card" data-cat="PL" data-k="shrimp peeled shrimp washing surimi grinding line 虾滑从虾仁清洗绞肉打浆灌装包装流水线" data-v=""><div class="thumb"><img src="assets/img/p183.jpg" alt="Shrimp Peeled Shrimp Washing Surimi Grinding Line" loading="lazy"></div><div class="meta"><h3><em>Shrimp Peeled Shrimp Washing Surimi Grinding Line</em>虾滑从虾仁清洗绞肉打浆灌装包装流水线</h3></div></article>
+<article class="card" data-cat="PL" data-k="peeled shrimp grading shelling washing sorting mixing line 虾仁传统分选剥壳清洗挑选质检搅拌流水线" data-v=""><div class="thumb"><img src="assets/img/p184.jpg" alt="Peeled Shrimp Grading Shelling Washing Sorting Mixing Line" loading="lazy"></div><div class="meta"><h3><em>Peeled Shrimp Grading Shelling Washing Sorting Mixing Line</em>虾仁传统分选剥壳清洗挑选质检搅拌流水线</h3></div></article>
+<article class="card" data-cat="PL" data-k="peeled shrimp line deheading shelling equipment 虾仁加工流水线去头剥壳设备" data-v=""><div class="thumb"><img src="assets/img/p185.jpg" alt="Peeled Shrimp Line Deheading Shelling Equipment" loading="lazy"></div><div class="meta"><h3><em>Peeled Shrimp Line Deheading Shelling Equipment</em>虾仁加工流水线去头剥壳设备</h3></div></article>
+<article class="card" data-cat="PL" data-k="peeled shrimp line draining equipment 虾仁加工流水线原料收购沥水计量设备" data-v=""><div class="thumb"><img src="assets/img/p186.jpg" alt="Peeled Shrimp Line Draining Equipment" loading="lazy"></div><div class="meta"><h3><em>Peeled Shrimp Line Draining Equipment</em>虾仁加工流水线原料收购沥水计量设备</h3></div></article>
+<article class="card" data-cat="PL" data-k="peeled shrimp washing draining quick freezing glazing packing equipment 虾仁加工清洗沥水速冻包冰复冻打包设备" data-v=""><div class="thumb"><img src="assets/img/p187.jpg" alt="Peeled Shrimp Washing Draining Quick Freezing Glazing Packing Equipment" loading="lazy"></div><div class="meta"><h3><em>Peeled Shrimp Washing Draining Quick Freezing Glazing Packing Equipment</em>虾仁加工清洗沥水速冻包冰复冻打包设备</h3></div></article>
+<article class="card" data-cat="PL" data-k="line equipment 熬制炒制调配流水线设备" data-v=""><div class="thumb"><img src="assets/img/p189.jpg" alt="Line Equipment" loading="lazy"></div><div class="meta"><h3><em>Line Equipment</em>熬制炒制调配流水线设备</h3></div></article>
+<article class="card" data-cat="PL" data-k="washing draining production line 百香果清洗沥水榨汁生产线" data-v=""><div class="thumb"><img src="assets/img/p191.jpg" alt="Washing Draining Production Line" loading="lazy"></div><div class="meta"><h3><em>Washing Draining Production Line</em>百香果清洗沥水榨汁生产线</h3></div></article>
+<article class="card" data-cat="PL" data-k="pasteurising sterilising air drying line equipment 包装巴氏杀菌风干流水线设备" data-v=""><div class="thumb"><img src="assets/img/p192.jpg" alt="Pasteurising Sterilising Air Drying Line Equipment" loading="lazy"></div><div class="meta"><h3><em>Pasteurising Sterilising Air Drying Line Equipment</em>包装巴氏杀菌风干流水线设备</h3></div></article>
+<article class="card" data-cat="PL" data-k="fish line 鲍鱼加工流水线" data-v=""><div class="thumb"><img src="assets/img/p193.jpg" alt="Fish Line" loading="lazy"></div><div class="meta"><h3><em>Fish Line</em>鲍鱼加工流水线</h3></div></article>
+<article class="card" data-cat="PL" data-k="line 菠萝加工流水线" data-v=""><div class="thumb"><img src="assets/img/p194.jpg" alt="Line" loading="lazy"></div><div class="meta"><h3><em>Line</em>菠萝加工流水线</h3></div></article>
+<article class="card" data-cat="PL" data-k="fish machine 带鱼加工流程" data-v=""><div class="thumb"><img src="assets/img/p195.jpg" alt="Fish Machine" loading="lazy"></div><div class="meta"><h3><em>Fish Machine</em>带鱼加工流程</h3></div></article>
+<article class="card" data-cat="PL" data-k="water boiling line equipment 糕鱿水煮加工流水线设备" data-v=""><div class="thumb"><img src="assets/img/p196.jpg" alt="Water Boiling Line Equipment" loading="lazy"></div><div class="meta"><h3><em>Water Boiling Line Equipment</em>糕鱿水煮加工流水线设备</h3></div></article>
+<article class="card" data-cat="PL" data-k="breading frying production line 裹粉过浆油炸生产线" data-v=""><div class="thumb"><img src="assets/img/p197.jpg" alt="Breading Frying Production Line" loading="lazy"></div><div class="meta"><h3><em>Breading Frying Production Line</em>裹粉过浆油炸生产线</h3></div></article>
+<article class="card" data-cat="PL" data-k="line 海虹青口贝加工流水线" data-v=""><div class="thumb"><img src="assets/img/p198.jpg" alt="Line" loading="lazy"></div><div class="meta"><h3><em>Line</em>海虹青口贝加工流水线</h3></div></article>
+<article class="card" data-cat="PL" data-k="washing line 胡萝卜清洗加工流水线" data-v=""><div class="thumb"><img src="assets/img/p199.jpg" alt="Washing Line" loading="lazy"></div><div class="meta"><h3><em>Washing Line</em>胡萝卜清洗加工流水线</h3></div></article>
+<article class="card" data-cat="PL" data-k="water boiling line 鸡爪加工水煮流水线" data-v=""><div class="thumb"><img src="assets/img/p201.jpg" alt="Water Boiling Line" loading="lazy"></div><div class="meta"><h3><em>Water Boiling Line</em>鸡爪加工水煮流水线</h3></div></article>
+<article class="card" data-cat="PL" data-k="fish weighing line equipment 金鲳鱼原料计量称重流水线设备" data-v=""><div class="thumb"><img src="assets/img/p204.jpg" alt="Fish Weighing Line Equipment" loading="lazy"></div><div class="meta"><h3><em>Fish Weighing Line Equipment</em>金鲳鱼原料计量称重流水线设备</h3></div></article>
+<article class="card" data-cat="PL" data-k="fish line weighing grading washing belly-opening equipment 罗非鱼加工流水线称重分选清洗开肚设备" data-v=""><div class="thumb"><img src="assets/img/p206.jpg" alt="Fish Line Weighing Grading Washing Belly-Opening Equipment" loading="lazy"></div><div class="meta"><h3><em>Fish Line Weighing Grading Washing Belly-Opening Equipment</em>罗非鱼加工流水线称重分选清洗开肚设备</h3></div></article>
+<article class="card" data-cat="PL" data-k="water boiling line 螺类水煮加工流水线" data-v=""><div class="thumb"><img src="assets/img/p207.jpg" alt="Water Boiling Line" loading="lazy"></div><div class="meta"><h3><em>Water Boiling Line</em>螺类水煮加工流水线</h3></div></article>
+<article class="card" data-cat="PL" data-k="x-ray impurity removing washing sorting line 螺卸料过水沥干x光除杂清洗挑选流水线" data-v=""><div class="thumb"><img src="assets/img/p208.jpg" alt="X-Ray Impurity Removing Washing Sorting Line" loading="lazy"></div><div class="meta"><h3><em>X-Ray Impurity Removing Washing Sorting Line</em>螺卸料过水沥干X光除杂清洗挑选流水线</h3></div></article>
+<article class="card" data-cat="PL" data-k="frying production line 面包油炸生产线" data-v=""><div class="thumb"><img src="assets/img/p210.jpg" alt="Frying Production Line" loading="lazy"></div><div class="meta"><h3><em>Frying Production Line</em>面包油炸生产线</h3></div></article>
+<article class="card" data-cat="PL" data-k="cuttlefish washing line equipment 墨鱼子剥皮盐磨清洗流水线设备" data-v=""><div class="thumb"><img src="assets/img/p211.jpg" alt="Cuttlefish Washing Line Equipment" loading="lazy"></div><div class="meta"><h3><em>Cuttlefish Washing Line Equipment</em>墨鱼子剥皮盐磨清洗流水线设备</h3></div></article>
+<article class="card" data-cat="PL" data-k="line 牛蛙加工流水线" data-v=""><div class="thumb"><img src="assets/img/p212.jpg" alt="Line" loading="lazy"></div><div class="meta"><h3><em>Line</em>牛蛙加工流水线</h3></div></article>
+<article class="card" data-cat="PL" data-k="water boiling cooling line 螃蟹水煮冷却加工流水线" data-v=""><div class="thumb"><img src="assets/img/p213.jpg" alt="Water Boiling Cooling Line" loading="lazy"></div><div class="meta"><h3><em>Water Boiling Cooling Line</em>螃蟹水煮冷却加工流水线</h3></div></article>
+<article class="card" data-cat="PL" data-k="line 桑葚加工作业流水线" data-v=""><div class="thumb"><img src="assets/img/p214.jpg" alt="Line" loading="lazy"></div><div class="meta"><h3><em>Line</em>桑葚加工作业流水线</h3></div></article>
+<article class="card" data-cat="PL" data-k="line equipment 生蚝加工流水线设备" data-v=""><div class="thumb"><img src="assets/img/p215.jpg" alt="Line Equipment" loading="lazy"></div><div class="meta"><h3><em>Line Equipment</em>生蚝加工流水线设备</h3></div></article>
+<article class="card" data-cat="PL" data-k="line 食品包装流水线" data-v=""><div class="thumb"><img src="assets/img/p216.jpg" alt="Line" loading="lazy"></div><div class="meta"><h3><em>Line</em>食品包装流水线</h3></div></article>
+<article class="card" data-cat="PL" data-k="water boiling shrimp line 水煮皮皮虾流水线" data-v=""><div class="thumb"><img src="assets/img/p217.jpg" alt="Water Boiling Shrimp Line" loading="lazy"></div><div class="meta"><h3><em>Water Boiling Shrimp Line</em>水煮皮皮虾流水线</h3></div></article>
+<article class="card" data-cat="PL" data-k="washing line 酸菜清洗修整流水线" data-v=""><div class="thumb"><img src="assets/img/p219.jpg" alt="Washing Line" loading="lazy"></div><div class="meta"><h3><em>Washing Line</em>酸菜清洗修整流水线</h3></div></article>
+<article class="card" data-cat="PL" data-k="shrimp line equipment 虾煮熟盒子虾加工流水线设备" data-v=""><div class="thumb"><img src="assets/img/p220.jpg" alt="Shrimp Line Equipment" loading="lazy"></div><div class="meta"><h3><em>Shrimp Line Equipment</em>虾煮熟盒子虾加工流水线设备</h3></div></article>
+<article class="card" data-cat="PL" data-k="shrimp line equipment 小龙虾加工流水线设备" data-v=""><div class="thumb"><img src="assets/img/p222.jpg" alt="Shrimp Line Equipment" loading="lazy"></div><div class="meta"><h3><em>Shrimp Line Equipment</em>小龙虾加工流水线设备</h3></div></article>
+<article class="card" data-cat="PL" data-k="line washing cooling packing equipment 腰果加工流水线清洗到炒干冷却打包设备" data-v=""><div class="thumb"><img src="assets/img/p223.jpg" alt="Line Washing Cooling Packing Equipment" loading="lazy"></div><div class="meta"><h3><em>Line Washing Cooling Packing Equipment</em>腰果加工流水线清洗到炒干冷却打包设备</h3></div></article>
+<article class="card" data-cat="PL" data-k="washing line equipment 椰子清洗取肉放水加工流水线设备" data-v=""><div class="thumb"><img src="assets/img/p224.jpg" alt="Washing Line Equipment" loading="lazy"></div><div class="meta"><h3><em>Washing Line Equipment</em>椰子清洗取肉放水加工流水线设备</h3></div></article>
+<article class="card" data-cat="PL" data-k="fish automatic equipment 鱼池抽出鱼进行分类回池自动化设备" data-v=""><div class="thumb"><img src="assets/img/p226.jpg" alt="Fish Automatic Equipment" loading="lazy"></div><div class="meta"><h3><em>Fish Automatic Equipment</em>鱼池抽出鱼进行分类回池自动化设备</h3></div></article>
+<article class="card" data-cat="PL" data-k="fish fish fillet line equipment 鱼加工成鱼柳、三去、免浆流水线设备" data-v=""><div class="thumb"><img src="assets/img/p227.jpg" alt="Fish Fish Fillet Line Equipment" loading="lazy"></div><div class="meta"><h3><em>Fish Fish Fillet Line Equipment</em>鱼加工成鱼柳、三去、免浆流水线设备</h3></div></article>
+<article class="card" data-cat="PL" data-k="fish back-opening line 鱼开背开片流水线" data-v=""><div class="thumb"><img src="assets/img/p228.jpg" alt="Fish Back-Opening Line" loading="lazy"></div><div class="meta"><h3><em>Fish Back-Opening Line</em>鱼开背开片流水线</h3></div></article>
+<article class="card" data-cat="PL" data-k="fish scaling washing line 鱼皮去鳞清洗流水线" data-v=""><div class="thumb"><img src="assets/img/p230.jpg" alt="Fish Scaling Washing Line" loading="lazy"></div><div class="meta"><h3><em>Fish Scaling Washing Line</em>鱼皮去鳞清洗流水线</h3></div></article>
+<article class="card" data-cat="PL" data-k="fish sorting line equipment 鱼品种挑选分规格流水线设备" data-v=""><div class="thumb"><img src="assets/img/p231.jpg" alt="Fish Sorting Line Equipment" loading="lazy"></div><div class="meta"><h3><em>Fish Sorting Line Equipment</em>鱼品种挑选分规格流水线设备</h3></div></article>
+<article class="card" data-cat="PL" data-k="fish balls line equipment 鱼丸肉丸加工流水线设备" data-v=""><div class="thumb"><img src="assets/img/p232.jpg" alt="Fish Balls Line Equipment" loading="lazy"></div><div class="meta"><h3><em>Fish Balls Line Equipment</em>鱼丸肉丸加工流水线设备</h3></div></article>
+<article class="card" data-cat="PL" data-k="washing line 原料番薯土豆莲藕马铃薯清洗作业流水线" data-v=""><div class="thumb"><img src="assets/img/p234.jpg" alt="Washing Line" loading="lazy"></div><div class="meta"><h3><em>Washing Line</em>原料番薯土豆莲藕马铃薯清洗作业流水线</h3></div></article>
+<article class="card" data-cat="PL" data-k="line equipment 猪肚加工流水线设备" data-v=""><div class="thumb"><img src="assets/img/p235.jpg" alt="Line Equipment" loading="lazy"></div><div class="meta"><h3><em>Line Equipment</em>猪肚加工流水线设备</h3></div></article>
+<article class="card" data-cat="PL" data-k="line 猪蹄加工流水线" data-v=""><div class="thumb"><img src="assets/img/p236.jpg" alt="Line" loading="lazy"></div><div class="meta"><h3><em>Line</em>猪蹄加工流水线</h3></div></article>
+<article class="card" data-cat="PL" data-k="packing production line 打包装箱作业生产线" data-v=""><div class="thumb"><img src="assets/img/p238.jpg" alt="Packing Production Line" loading="lazy"></div><div class="meta"><h3><em>Packing Production Line</em>打包装箱作业生产线</h3></div></article>
+<article class="card" data-cat="PL" data-k="conveying production line 交叉输送生产线" data-v=""><div class="thumb"><img src="assets/img/p240.jpg" alt="Conveying Production Line" loading="lazy"></div><div class="meta"><h3><em>Conveying Production Line</em>交叉输送生产线</h3></div></article>
+<article class="card" data-cat="PL" data-k="conveying production line 龙骨输送生产线" data-v=""><div class="thumb"><img src="assets/img/p241.jpg" alt="Conveying Production Line" loading="lazy"></div><div class="meta"><h3><em>Conveying Production Line</em>龙骨输送生产线</h3></div></article>
+<article class="card" data-cat="PL" data-k="cuttlefish production line 墨鱼子作业生产线" data-v=""><div class="thumb"><img src="assets/img/p242.jpg" alt="Cuttlefish Production Line" loading="lazy"></div><div class="meta"><h3><em>Cuttlefish Production Line</em>墨鱼子作业生产线</h3></div></article>
+<article class="card" data-cat="PL" data-k="production line 屠宰作业生产线" data-v=""><div class="thumb"><img src="assets/img/p243.jpg" alt="Production Line" loading="lazy"></div><div class="meta"><h3><em>Production Line</em>屠宰作业生产线</h3></div></article>
+<article class="card" data-cat="PL" data-k="shrimp production line 虾作业生产线" data-v=""><div class="thumb"><img src="assets/img/p244.jpg" alt="Shrimp Production Line" loading="lazy"></div><div class="meta"><h3><em>Shrimp Production Line</em>虾作业生产线</h3></div></article>
+<article class="card" data-cat="PL" data-k="minced fish process line 鱼作业生产线" data-v=""><div class="thumb"><img src="assets/img/p245.jpg" alt="Minced fish process line" loading="lazy"></div><div class="meta"><h3><em>Minced fish process line</em>鱼作业生产线</h3></div></article>
+<article class="card" data-cat="CONV" data-k="barrel dumper 倒料机（大桶）" data-v=""><div class="thumb"><img src="assets/img/p247.jpg" alt="Barrel Dumper" loading="lazy"></div><div class="meta"><h3><em>Barrel Dumper</em>倒料机（大桶）</h3></div></article>
+<article class="card" data-cat="CONV" data-k="tank dumper 倒料机（料桶）" data-v=""><div class="thumb"><img src="assets/img/p248.jpg" alt="Tank Dumper" loading="lazy"></div><div class="meta"><h3><em>Tank Dumper</em>倒料机（料桶）</h3></div></article>
+<article class="card" data-cat="CONV" data-k="conveyor belt 放血输送带-活鲜" data-v=""><div class="thumb"><img src="assets/img/p249.jpg" alt="Conveyor Belt" loading="lazy"></div><div class="meta"><h3><em>Conveyor Belt</em>放血输送带-活鲜</h3></div></article>
+<article class="card" data-cat="CONV" data-k="conveyor belt 分流输送带" data-v=""><div class="thumb"><img src="assets/img/p250.jpg" alt="Conveyor Belt" loading="lazy"></div><div class="meta"><h3><em>Conveyor Belt</em>分流输送带</h3></div></article>
+<article class="card" data-cat="CONV" data-k="conveyor belt 分流推杆式输送带" data-v=""><div class="thumb"><img src="assets/img/p251.jpg" alt="Conveyor Belt" loading="lazy"></div><div class="meta"><h3><em>Conveyor Belt</em>分流推杆式输送带</h3></div></article>
+<article class="card" data-cat="CONV" data-k="conveyor belt 感应自启动输送带" data-v=""><div class="thumb"><img src="assets/img/p252.jpg" alt="Conveyor Belt" loading="lazy"></div><div class="meta"><h3><em>Conveyor Belt</em>感应自启动输送带</h3></div></article>
+<article class="card" data-cat="CONV" data-k="drum machine 滚筒传递架" data-v=""><div class="thumb"><img src="assets/img/p253.jpg" alt="Drum Machine" loading="lazy"></div><div class="meta"><h3><em>Drum Machine</em>滚筒传递架</h3></div></article>
+<article class="card" data-cat="CONV" data-k="conveyor belt 环形循环输送带" data-v=""><div class="thumb"><img src="assets/img/p255.jpg" alt="Conveyor Belt" loading="lazy"></div><div class="meta"><h3><em>Conveyor Belt</em>环形循环输送带</h3></div></article>
+<article class="card" data-cat="CONV" data-k="conveyor belt 平面输送带" data-v=""><div class="thumb"><img src="assets/img/p256.jpg" alt="Conveyor Belt" loading="lazy"></div><div class="meta"><h3><em>Conveyor Belt</em>平面输送带</h3></div></article>
+<article class="card" data-cat="CONV" data-k="elevator 提升机" data-v=""><div class="thumb"><img src="assets/img/p257.jpg" alt="Elevator" loading="lazy"></div><div class="meta"><h3><em>Elevator</em>提升机</h3></div></article>
+<article class="card" data-cat="CONV" data-k="conveying machine 悬挂轨道输送" data-v=""><div class="thumb"><img src="assets/img/p258.jpg" alt="Conveying Machine" loading="lazy"></div><div class="meta"><h3><em>Conveying Machine</em>悬挂轨道输送</h3></div></article>
+<article class="card" data-cat="CONV" data-k="dock material lift 月台原料升降机" data-v=""><div class="thumb"><img src="assets/img/p259.jpg" alt="Dock Material Lift" loading="lazy"></div><div class="meta"><h3><em>Dock Material Lift</em>月台原料升降机</h3></div></article>
+<article class="card" data-cat="CONV" data-k="vibrating conveyor 震动散料输送机" data-v=""><div class="thumb"><img src="assets/img/p260.jpg" alt="Vibrating Conveyor" loading="lazy"></div><div class="meta"><h3><em>Vibrating Conveyor</em>震动散料输送机</h3></div></article>
+<article class="card" data-cat="CONV" data-k="turning conveyor belt 转弯输送带" data-v=""><div class="thumb"><img src="assets/img/p261.jpg" alt="Turning conveyor belt" loading="lazy"></div><div class="meta"><h3><em>Turning conveyor belt</em>转弯输送带</h3></div></article>
+<article class="card" data-cat="CONV" data-k="conveyor belt 装货卸货输送带" data-v=""><div class="thumb"><img src="assets/img/p262.jpg" alt="Conveyor Belt" loading="lazy"></div><div class="meta"><h3><em>Conveyor Belt</em>装货卸货输送带</h3></div></article>
+<article class="card" data-cat="FZ" data-k="plate belt quick freezing tunnel 板带冲击式速冻隧道" data-v=""><div class="thumb"><img src="assets/img/p264.jpg" alt="Plate Belt Quick Freezing Tunnel" loading="lazy"></div><div class="meta"><h3><em>Plate Belt Quick Freezing Tunnel</em>板带冲击式速冻隧道</h3></div></article>
+<article class="card" data-cat="FZ" data-k="internal structure of double spiral quick-freezing 单螺旋速冻机" data-v=""><div class="thumb"><img src="assets/img/p265.jpg" alt="Internal Structure of Double Spiral Quick-freezing" loading="lazy"></div><div class="meta"><h3><em>Internal Structure of Double Spiral Quick-freezing</em>单螺旋速冻机</h3></div></article>
+<article class="card" data-cat="FZ" data-k="tunnel machine 复冻隧道" data-v=""><div class="thumb"><img src="assets/img/p266.jpg" alt="Tunnel Machine" loading="lazy"></div><div class="meta"><h3><em>Tunnel Machine</em>复冻隧道</h3></div></article>
+<article class="card" data-cat="FZ" data-k="double spiral quick-freezing machine 双螺旋速冻机" data-v=""><div class="thumb"><img src="assets/img/p267.jpg" alt="Double Spiral Quick-freezing Machine" loading="lazy"></div><div class="meta"><h3><em>Double Spiral Quick-freezing Machine</em>双螺旋速冻机</h3></div></article>
+<article class="card" data-cat="FZ" data-k="mesh belt quick freezing tunnel 网带冲击式速冻隧道" data-v=""><div class="thumb"><img src="assets/img/p268.jpg" alt="Mesh Belt Quick Freezing Tunnel" loading="lazy"></div><div class="meta"><h3><em>Mesh Belt Quick Freezing Tunnel</em>网带冲击式速冻隧道</h3></div></article>
+<article class="card" data-cat="FZ" data-k="cold storage board 库板" data-v=""><div class="thumb"><img src="assets/img/p270.jpg" alt="Cold Storage Board" loading="lazy"></div><div class="meta"><h3><em>Cold Storage Board</em>库板</h3></div></article>
+<article class="card" data-cat="FZ" data-k="flake ice machine 片冰机" data-v=""><div class="thumb"><img src="assets/img/p272.jpg" alt="Flake Ice Machine" loading="lazy"></div><div class="meta"><h3><em>Flake Ice Machine</em>片冰机</h3></div></article>
+<article class="card" data-cat="FZ" data-k="plate freezer 平板急冻机" data-v=""><div class="thumb"><img src="assets/img/p273.jpg" alt="Plate Freezer" loading="lazy"></div><div class="meta"><h3><em>Plate Freezer</em>平板急冻机</h3></div></article>
+<article class="card" data-cat="FZ" data-k="water chiller 水制冷机" data-v=""><div class="thumb"><img src="assets/img/p274.jpg" alt="Water Chiller" loading="lazy"></div><div class="meta"><h3><em>Water Chiller</em>水制冷机</h3></div></article>
+<article class="card" data-cat="COLD" data-k="insulated water tank 保温水池" data-v=""><div class="thumb"><img src="assets/img/p278.jpg" alt="Insulated Water Tank" loading="lazy"></div><div class="meta"><h3><em>Insulated Water Tank</em>保温水池</h3></div></article>
+<article class="card" data-cat="COLD" data-k="refrigeration type coloring tank 化色柜" data-v=""><div class="thumb"><img src="assets/img/p279.jpg" alt="Refrigeration type coloring tank" loading="lazy"></div><div class="meta"><h3><em>Refrigeration type coloring tank</em>化色柜</h3></div></article>
+<article class="card" data-cat="COLD" data-k="live holding tank 暂养池" data-v=""><div class="thumb"><img src="assets/img/p281.jpg" alt="Live Holding Tank" loading="lazy"></div><div class="meta"><h3><em>Live Holding Tank</em>暂养池</h3></div></article>
+<article class="card" data-cat="COLD" data-k="refrigerated colour-developing cabinet 制冷式化色柜" data-v=""><div class="thumb"><img src="assets/img/p283.jpg" alt="Refrigerated Colour-developing Cabinet" loading="lazy"></div><div class="meta"><h3><em>Refrigerated Colour-developing Cabinet</em>制冷式化色柜</h3></div></article>
+<article class="card" data-cat="FORM" data-k="frozen block breaker 冻块压散机" data-v=""><div class="thumb"><img src="assets/img/p286.jpg" alt="Frozen Block Breaker" loading="lazy"></div><div class="meta"><h3><em>Frozen Block Breaker</em>冻块压散机</h3></div></article>
+<article class="card" data-cat="FORM" data-k="tray machine 冻盘脱块机" data-v=""><div class="thumb"><img src="assets/img/p287.jpg" alt="Tray Machine" loading="lazy"></div><div class="meta"><h3><em>Tray Machine</em>冻盘脱块机</h3></div></article>
+<article class="card" data-cat="FORM" data-k="bbq skewer machine 烧烤串串机" data-v=""><div class="thumb"><img src="assets/img/p288.jpg" alt="BBQ Skewer Machine" loading="lazy"></div><div class="meta"><h3><em>BBQ Skewer Machine</em>烧烤串串机</h3></div></article>
+<article class="card" data-cat="FORM" data-k="flattening machine 整型压平机" data-v=""><div class="thumb"><img src="assets/img/p290.jpg" alt="Flattening machine" loading="lazy"></div><div class="meta"><h3><em>Flattening machine</em>整型压平机</h3></div></article>
+<article class="card" data-cat="PK" data-k="packing automatic machine 打包定量自动秤" data-v=""><div class="thumb"><img src="assets/img/p294.jpg" alt="Packing Automatic Machine" loading="lazy"></div><div class="meta"><h3><em>Packing Automatic Machine</em>打包定量自动秤</h3></div></article>
+<article class="card" data-cat="PK" data-k="packing unit 打包套袋定量装置" data-v=""><div class="thumb"><img src="assets/img/p295.jpg" alt="Packing Unit" loading="lazy"></div><div class="meta"><h3><em>Packing Unit</em>打包套袋定量装置</h3></div></article>
+<article class="card" data-cat="PK" data-k="fixed-weight combination batcher 定重组合配量机" data-v=""><div class="thumb"><img src="assets/img/p297.jpg" alt="Fixed-weight Combination Batcher" loading="lazy"></div><div class="meta"><h3><em>Fixed-weight Combination Batcher</em>定重组合配量机</h3></div></article>
+<article class="card" data-cat="PK" data-k="packing machine 封切包装机" data-v=""><div class="thumb"><img src="assets/img/p298.jpg" alt="Packing Machine" loading="lazy"></div><div class="meta"><h3><em>Packing Machine</em>封切包装机</h3></div></article>
+<article class="card" data-cat="PK" data-k="machine (manual) 灌装机（手动式）" data-v=""><div class="thumb"><img src="assets/img/p299.jpg" alt="Machine (Manual)" loading="lazy"></div><div class="meta"><h3><em>Machine (Manual)</em>灌装机（手动式）</h3></div></article>
+<article class="card" data-cat="PK" data-k="packing machine 盒子封膜包装机" data-v=""><div class="thumb"><img src="assets/img/p300.jpg" alt="Packing Machine" loading="lazy"></div><div class="meta"><h3><em>Packing Machine</em>盒子封膜包装机</h3></div></article>
+<article class="card" data-cat="PK" data-k="packing machine 盒子热收膜包装机" data-v=""><div class="thumb"><img src="assets/img/p301.jpg" alt="Packing Machine" loading="lazy"></div><div class="meta"><h3><em>Packing Machine</em>盒子热收膜包装机</h3></div></article>
+<article class="card" data-cat="PK" data-k="conveyor belt 夹箱喷码输送带" data-v=""><div class="thumb"><img src="assets/img/p303.jpg" alt="Conveyor Belt" loading="lazy"></div><div class="meta"><h3><em>Conveyor Belt</em>夹箱喷码输送带</h3></div></article>
+<article class="card" data-cat="PK" data-k="paste filling machine 浆料定量灌装机" data-v=""><div class="thumb"><img src="assets/img/p305.jpg" alt="Paste Filling Machine" loading="lazy"></div><div class="meta"><h3><em>Paste Filling Machine</em>浆料定量灌装机</h3></div></article>
+<article class="card" data-cat="PK" data-k="continuous vacuum packing machine 连续上下覆膜真空包装机" data-v=""><div class="thumb"><img src="assets/img/p306.jpg" alt="Continuous Vacuum Packing Machine" loading="lazy"></div><div class="meta"><h3><em>Continuous Vacuum Packing Machine</em>连续上下覆膜真空包装机</h3></div></article>
+<article class="card" data-cat="PK" data-k="packing machine 免浆类定量包装机" data-v=""><div class="thumb"><img src="assets/img/p308.jpg" alt="Packing Machine" loading="lazy"></div><div class="meta"><h3><em>Packing Machine</em>免浆类定量包装机</h3></div></article>
+<article class="card" data-cat="PK" data-k="vacuum packing machine 气调式真空包装机" data-v=""><div class="thumb"><img src="assets/img/p312.jpg" alt="Vacuum Packing Machine" loading="lazy"></div><div class="meta"><h3><em>Vacuum Packing Machine</em>气调式真空包装机</h3></div></article>
+<article class="card" data-cat="PK" data-k="vacuum packing machine 气调式真空包装机" data-v=""><div class="thumb"><img src="assets/img/p313.jpg" alt="Vacuum Packing Machine" loading="lazy"></div><div class="meta"><h3><em>Vacuum Packing Machine</em>气调式真空包装机</h3></div></article>
+<article class="card" data-cat="PK" data-k="vacuum packing machine 气调式真空包装机" data-v=""><div class="thumb"><img src="assets/img/p314.jpg" alt="Vacuum Packing Machine" loading="lazy"></div><div class="meta"><h3><em>Vacuum Packing Machine</em>气调式真空包装机</h3></div></article>
+<article class="card" data-cat="PK" data-k="sealing machine 热封口机" data-v=""><div class="thumb"><img src="assets/img/p315.jpg" alt="Sealing Machine" loading="lazy"></div><div class="meta"><h3><em>Sealing Machine</em>热封口机</h3></div></article>
+<article class="card" data-cat="PK" data-k="packing machine 热收膜包装机" data-v=""><div class="thumb"><img src="assets/img/p317.jpg" alt="Packing Machine" loading="lazy"></div><div class="meta"><h3><em>Packing Machine</em>热收膜包装机</h3></div></article>
+<article class="card" data-cat="PK" data-k="tunnel-type vacuum packing machine 上下覆膜隧道式真空包装机" data-v=""><div class="thumb"><img src="assets/img/p318.jpg" alt="Tunnel-type Vacuum Packing Machine" loading="lazy"></div><div class="meta"><h3><em>Tunnel-type Vacuum Packing Machine</em>上下覆膜隧道式真空包装机</h3></div></article>
+<article class="card" data-cat="PK" data-k="weighing machine 生产计量秤重机" data-v=""><div class="thumb"><img src="assets/img/p319.jpg" alt="Weighing Machine" loading="lazy"></div><div class="meta"><h3><em>Weighing Machine</em>生产计量秤重机</h3></div></article>
+<article class="card" data-cat="PK" data-k="sealing machine 脱气封口机" data-v=""><div class="thumb"><img src="assets/img/p321.jpg" alt="Sealing Machine" loading="lazy"></div><div class="meta"><h3><em>Sealing Machine</em>脱气封口机</h3></div></article>
+<article class="card" data-cat="PK" data-k="raw material weighing scale 原料计量称" data-v=""><div class="thumb"><img src="assets/img/p322.jpg" alt="Raw Material Weighing Scale" loading="lazy"></div><div class="meta"><h3><em>Raw Material Weighing Scale</em>原料计量称</h3></div></article>
+<article class="card" data-cat="PK" data-k="vacuum packing machine 真空包装机翻盖式" data-v=""><div class="thumb"><img src="assets/img/p323.jpg" alt="Vacuum Packing Machine" loading="lazy"></div><div class="meta"><h3><em>Vacuum Packing Machine</em>真空包装机翻盖式</h3></div></article>
+<article class="card" data-cat="PK" data-k="vacuum packing machine 真空包装机滚动式" data-v=""><div class="thumb"><img src="assets/img/p324.jpg" alt="Vacuum Packing Machine" loading="lazy"></div><div class="meta"><h3><em>Vacuum Packing Machine</em>真空包装机滚动式</h3></div></article>
+<article class="card" data-cat="PK" data-k="automatic packing machine 自动给袋包装机" data-v=""><div class="thumb"><img src="assets/img/p326.jpg" alt="Automatic Packing Machine" loading="lazy"></div><div class="meta"><h3><em>Automatic Packing Machine</em>自动给袋包装机</h3></div></article>
+<article class="card" data-cat="PK" data-k="automatic packing machine 自动给袋包装机" data-v=""><div class="thumb"><img src="assets/img/p327.jpg" alt="Automatic Packing Machine" loading="lazy"></div><div class="meta"><h3><em>Automatic Packing Machine</em>自动给袋包装机</h3></div></article>
+<article class="card" data-cat="PK" data-k="automatic vacuum packing machine 自动给袋式真空包装机" data-v=""><div class="thumb"><img src="assets/img/p328.jpg" alt="Automatic Vacuum Packing Machine" loading="lazy"></div><div class="meta"><h3><em>Automatic Vacuum Packing Machine</em>自动给袋式真空包装机</h3></div></article>
+<article class="card" data-cat="PK" data-k="automatic counting box filler 自动计数装箱机" data-v=""><div class="thumb"><img src="assets/img/p329.jpg" alt="Automatic Counting Box Filler" loading="lazy"></div><div class="meta"><h3><em>Automatic Counting Box Filler</em>自动计数装箱机</h3></div></article>
+<article class="card" data-cat="PK" data-k="combination weighing machine 组合称" data-v=""><div class="thumb"><img src="assets/img/p330.jpg" alt="Combination weighing machine" loading="lazy"></div><div class="meta"><h3><em>Combination weighing machine</em>组合称</h3></div></article>
+<article class="card" data-cat="PK" data-k="sealing machine pe胶袋封口机" data-v=""><div class="thumb"><img src="assets/img/p331.jpg" alt="Sealing Machine" loading="lazy"></div><div class="meta"><h3><em>Sealing Machine</em>PE胶袋封口机</h3></div></article>
+<article class="card" data-cat="GEN" data-k="continuous basin machine 连续翻转式脱盆机" data-v=""><div class="thumb"><img src="assets/img/p333.jpg" alt="Continuous Basin Machine" loading="lazy"></div><div class="meta"><h3><em>Continuous Basin Machine</em>连续翻转式脱盆机</h3></div></article>
+<article class="card" data-cat="GEN" data-k="basin machine 脱盆机推送水槽式" data-v=""><div class="thumb"><img src="assets/img/p335.jpg" alt="Basin Machine" loading="lazy"></div><div class="meta"><h3><em>Basin Machine</em>脱盆机推送水槽式</h3></div></article>
+<article class="card" data-cat="STER" data-k="spraying sterilising conveyor belt 喷雾消毒输送带" data-v=""><div class="thumb"><img src="assets/img/p336.jpg" alt="Spraying Sterilising Conveyor Belt" loading="lazy"></div><div class="meta"><h3><em>Spraying Sterilising Conveyor Belt</em>喷雾消毒输送带</h3></div></article>
+<article class="card" data-cat="STER" data-k="air shower machine 风淋室" data-v=""><div class="thumb"><img src="assets/img/p340.jpg" alt="Air Shower Machine" loading="lazy"></div><div class="meta"><h3><em>Air Shower Machine</em>风淋室</h3></div></article>
+<article class="card" data-cat="QC" data-k="sorting conveyor belt 灯光质检挑选输送带" data-v=""><div class="thumb"><img src="assets/img/p342.jpg" alt="Sorting Conveyor Belt" loading="lazy"></div><div class="meta"><h3><em>Sorting Conveyor Belt</em>灯光质检挑选输送带</h3></div></article>
+<article class="card" data-cat="QC" data-k="lighting working conveyor 灯光输送带" data-v=""><div class="thumb"><img src="assets/img/p344.jpg" alt="Lighting Working Conveyor" loading="lazy"></div><div class="meta"><h3><em>Lighting Working Conveyor</em>灯光输送带</h3></div></article>
+<article class="card" data-cat="QC" data-k="metal detector 金属探测器" data-v=""><div class="thumb"><img src="assets/img/p345.jpg" alt="Metal Detector" loading="lazy"></div><div class="meta"><h3><em>Metal Detector</em>金属探测器</h3></div></article>
+<article class="card" data-cat="AUTO" data-k="special-purpose system 计量秤系统" data-v=""><div class="thumb"><img src="assets/img/p348.jpg" alt="Special-purpose System" loading="lazy"></div><div class="meta"><h3><em>Special-purpose System</em>计量秤系统</h3></div></article>
+<article class="card" data-cat="AUTO" data-k="special-purpose system 计量系统" data-v=""><div class="thumb"><img src="assets/img/p349.jpg" alt="Special-purpose System" loading="lazy"></div><div class="meta"><h3><em>Special-purpose System</em>计量系统</h3></div></article>
+    </div>
+    <p class="hint" id="hint">No match. Try another keyword, or send us your requirement — we build non-standard machines too.</p>
+
+    <div class="cta">
+      <div>
+        <h3>Need a machine not listed here?<small style="display:block;font-size:12px;color:var(--muted);font-weight:400;margin-top:3px">清单里没有的，我们也可以按工艺定制</small></h3>
+        <p>Send us the product, size range and required capacity. We reply with a machine selection and a quotation, usually within one working day.</p>
+      </div>
+      <a class="wa" href="https://wa.me/8613927272545" style="padding:12px 18px">Chat on WhatsApp</a>
+    </div>
+  </main>
+</div>
+
+<footer>
+  <div class="foot">
+    <span>© 2026 <b>Zhanjiang Peninsula Intelligent Manufacturing Machinery Co., Ltd.</b> · 湛江市半岛智造机械有限公司</span>
+    <span>Tel / WhatsApp +86-13927272545 · k13802348282@126.com</span>
+  </div>
+</footer>
+
+<div class="lb" id="lb">
+  <span class="x" id="lbx">&times;</span>
+  <div id="lbb"><img id="lbi" src="assets/img/p001.jpg" alt=""></div>
+  <div class="cap" id="lbc"></div>
+</div>
+
+<script>
+var grid = document.getElementById('grid');
+var cards = [].slice.call(grid.querySelectorAll('.card'));
+var catBtns = [].slice.call(document.querySelectorAll('.cat'));
+var qBox = document.getElementById('q');
+var shown = document.getElementById('shown');
+var hint = document.getElementById('hint');
+var curCat = 'all';
+
+function apply() {
+  var q = (qBox.value || '').trim().toLowerCase();
+  var n = 0;
+  cards.forEach(function (c) {
+    var okCat = curCat === 'all' || c.getAttribute('data-cat') === curCat;
+    var okQ = !q || c.getAttribute('data-k').indexOf(q) > -1;
+    var ok = okCat && okQ;
+    c.style.display = ok ? '' : 'none';
+    if (ok) n++;
+  });
+  shown.textContent = n;
+  hint.style.display = n ? 'none' : 'block';
+}
+catBtns.forEach(function (b) {
+  b.addEventListener('click', function () {
+    catBtns.forEach(function (x) { x.classList.remove('on'); });
+    b.classList.add('on');
+    curCat = b.getAttribute('data-c');
+    apply();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+qBox.addEventListener('input', apply);
+
+var lb = document.getElementById('lb'), lbb = document.getElementById('lbb'), lbc = document.getElementById('lbc');
+function label(c) {
+  var em = c.querySelector('em');
+  return em.textContent + ' · ' + c.querySelector('h3').textContent.replace(em.textContent, '');
+}
+cards.forEach(function (c) {
+  c.addEventListener('click', function () {
+    var img = c.querySelector('img');
+    var v = c.getAttribute('data-v');
+    if (v) {
+      lbb.innerHTML = '<video src="' + v + '" controls autoplay playsinline poster="' + (img ? img.src : '') + '"></video>';
+      lbc.textContent = label(c) + ' — video / 实拍视频';
+    } else if (img) {
+      lbb.innerHTML = '<img src="' + img.src + '" alt="' + img.alt + '">';
+      lbc.textContent = label(c);
+    } else { return; }
+    lb.classList.add('on');
+  });
+});
+function closeLb() { lb.classList.remove('on'); lbb.innerHTML = ''; }
+document.getElementById('lbx').addEventListener('click', closeLb);
+lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeLb(); });
+</script>
+</body>
+</html>
